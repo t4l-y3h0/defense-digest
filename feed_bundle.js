@@ -21482,18 +21482,18 @@ window.DEFENSE_BRIEF_FEED = {
    "date": "2027-01-01",
    "slot": "1000",
    "wstart": "2027-01-01T04:03:00Z",
-   "wend": "2027-01-01T08:03:00Z",
+   "wend": "2027-01-01T08:49:00Z",
    "digest": {
     "bluf": {
      "en": [
-      "Lockheed Martin successfully tests ramjet-powered PrSM variant for U.S. Army maritime strike, reaching ranges beyond 500 nautical miles.",
-      "Japan pivots aerial strategy, prioritizing 80 collaborative combat aircraft (CCA) over additional manned fighters by 2031.",
-      "Pentagon intelligence identifies China's sixth-generation naval fighter as the J-50, signaling a major leap in carrier-based stealth capabilities."
+      "Japan adjusts its force structure plans to procure 80 autonomous wingman drones (CCAs) by 2031 instead of acquiring 30 additional manned fighter jets.",
+      "Lockheed Martin successfully conducted the first flight test of a ramjet-powered Precision Strike Missile (PrSM) variant designed for maritime strike.",
+      "The new missile system aims to engage naval targets at ranges up to 539 nautical miles from land-based mobile launchers."
      ],
      "he": [
-      "לוקהיד מרטין השלימה בהצלחה ניסוי טיסה בגרסה המונעת במנוע רמג׳ט של טיל ה-PrSM עבור צבא ארה״ב; הטיל מיועד לתקיפה ימית והגיע לטווחים העולים על 500 מיילים ימיים.",
-      "יפן משנה כיוון באסטרטגיה האווירית שלה ומתעדפת הצטיידות ב-80 כלי טיס קרביים שיתופיים (CCA) על פני רכש מטוסי קרב מאוישים נוספים עד שנת 2031.",
-      "מודיעין הפנטגון מזהה את מטוס הקרב הימי מהדור השישי של סין כ-J-50, צעד המסמן קפיצת מדרגה משמעותית ביכולות החמקנות המופעלות מנושאות מטוסים."
+      "יפן עדכנה את תוכנית ההצטיידות האווירית שלה ותצטייד ב-80 כלי טיס קרביים שיתופיים (CCA) עד שנת 2031, במקום רכישת 30 מטוסי קרב מאוישים נוספים.",
+      "לוקהיד מרטין ביצעה ניסוי טיסה ראשון ומוצלח בגרסת מנוע מגח-סילון (Ramjet) של טיל ה-PrSM, המיועדת לתקיפה ימית.",
+      "מערכת הטילים החדשה נועדה לתקוף מטרות ימיות בטווחים של עד 539 מיילים ימיים ממשגרים קרקעיים ניידים."
      ]
     }
    },
@@ -21501,540 +21501,76 @@ window.DEFENSE_BRIEF_FEED = {
     {
      "id": "B1",
      "domain": "aerial",
-     "priority": "high",
+     "priority": "standard",
+     "tier": "brief",
      "statuses": [
       "CONFIRMED"
      ],
      "country": "JP",
      "countryHe": "יפן",
-     "type": "UAS",
-     "typeHe": "כטב״ם",
+     "type": "Autonomous Aerial Systems",
+     "typeHe": "מערכות אוויר אוטונומיות",
      "h": {
-      "en": "Japan to Procure 80 Wingman Drones Instead of Additional Manned Fighters",
-      "he": "יפן תרכוש 80 כטב״מי ליווי קרבי במקום מטוסי קרב מאוישים נוספים"
+      "en": "Japan Adjusts Force Structure to Procure 80 Collaborative Combat Aircraft by 2031",
+      "he": "יפן משנה את מבנה הכוח: תרכוש 80 כלי טיס קרביים שיתופיים (CCA) עד שנת 2031 במקום 30 מטוסי קרב."
      },
      "s": {
-      "en": "Japan has revised its defense procurement plan to include 80 collaborative combat aircraft (CCA) by 2031, reducing the planned acquisition of manned fighters by 30 units.",
-      "he": "יפן עדכנה את תוכנית הרכש הביטחונית שלה, שתכלול כעת 80 כלי טיס קרביים שיתופיים (CCA) עד שנת 2031, תוך צמצום רכש מטוסי הקרב המאוישים המתוכנן ב-30 יחידות."
+      "en": "Japan has revised its aerial procurement strategy to acquire 80 autonomous wingman drones instead of purchasing 30 additional manned fighter jets by 2031. The decision reflects a strategic shift toward uncrewed collaborative combat aircraft to enhance air force mass and operational flexibility.",
+      "he": "יפן עדכנה את אסטרטגיית הרכש האווירי שלה ותצטייד ב-80 כטב״מי ליווי קרבי אוטונומיים עד שנת 2031, במקום רכישת 30 מטוסי קרב מאוישים נוספים. ההחלטה משקפת מעבר אסטרטגי לעבר כלי טיס קרביים שיתופיים (CCA) להגדלת המסה הקרבית והגמישות המבצעית."
      },
      "what": {
-      "en": "The Japanese Ministry of Defense is shifting focus toward autonomous systems to augment its air superiority. These 80 wingman drones will be designed to operate alongside the F-35 and the future GCAP fighter, performing roles such as electronic warfare, reconnaissance, and missile carriage.",
-      "he": "משרד ההגנה היפני מסיט את המוקד למערכות אוטונומיות כדי לתגבר את העליונות האווירית שלו. 80 כטב״מי הליווי הקרבי יתוכננו לפעול לצד ה-F-35 ומטוס הקרב העתידי (GCAP), ויבצעו משימות כגון לוחמה אלקטרונית, סיור ונשיאת חימוש."
+      "en": "The Japanese Ministry of Defense is pivoting its air force modernization plan by replacing an envisioned batch of 30 manned tactical fighters with 80 uncrewed wingman drones (Collaborative Combat Aircraft / CCA) targeted for operational capability by 2031. This move aims to contain platform procurement costs while building high-density crewed-uncrewed teaming (MUM-T) formations for the Japan Air Self-Defense Force.",
+      "he": "משרד ההגנה היפני משנה את תוכניות המודרניזציה של חיל האוויר שלו וממיר רכש מתוכנן של 30 מטוסי קרב מאוישים ב-80 כטב״מי ליווי קרבי (CCA), המיועדים להגיע לכשירות מבצעית עד שנת 2031. המהלך נועד לצמצם את עלויות ההצטיידות תוך בניית מערכי צוותי אוויר מאוישים-בלתי מאוישים (MUM-T) בחיל האוויר היפני."
      },
      "figs": {
-      "seller": "Domestic/International TBD",
+      "en": "Quantity: 80 wingman drones (replacing 30 manned fighters); Timeline: Target operational deployment by 2031; Contract value: Not disclosed.",
+      "he": "כמות: 80 כטב״מי ליווי קרבי (במקום 30 מטוסי קרב מאוישים); לוח זמנים: יעד פריסה מבצעית עד 2031; שווי חוזה: לא פורסם.",
+      "val": "",
       "buyer": "Japan Air Self-Defense Force",
-      "item": "Collaborative Combat Aircraft (CCA)",
-      "val": "N/A",
-      "deal_date": "2026-12-31",
-      "rep_date": "2026-12-31",
-      "en": "seller: Domestic/International TBD · buyer: Japan Air Self-Defense Force · item: Collaborative Combat Aircraft (CCA) · deal_date: 2026-12-31 · rep_date: 2026-12-31",
-      "he": "יצרן/ספק: מקומי/בינלאומי (טרם נקבע) · רוכש/מפעיל: חיל האוויר של יפן · מערכת/פרויקט: כלי טיס קרבי שיתופי (CCA) · תאריך עסקה: 31/12/2026 · תאריך דיווח: 31/12/2026"
+      "seller": "",
+      "item": "80 Wingman Drones (CCA)"
      },
      "why": {
-      "en": "This move reflects a global trend toward 'loyal wingman' concepts, addressing the high cost of manned platforms and the need for mass in contested environments.",
-      "he": "מהלך זה משקף מגמה עולמית לעבר תפיסות של ״כטב״ם ליווי קרבי״, הנותנות מענה לעלות הגבוהה של פלטפורמות מאוישות ולצורך במסה בסביבות רוויות איומים."
+      "en": "Illustrates the accelerating Indo-Pacific defense procurement shift toward cost-effective massed uncrewed combat platforms to complement top-tier manned fighters against dense adversary anti-access/area-denial (A2/AD) envelopes.",
+      "he": "המהלך ממחיש את המעבר המואץ באזור האינדו-פסיפי לרכש מרוכז של פלטפורמות לחימה בלתי מאוישות וחסכוניות, המיועדות להשלים את מטוסי הקרב המאוישים מול איומי מניעת גישה ושלל אזורים (A2/AD) צפופים."
      },
      "israel": {
-      "en": "Israel is a pioneer in UAS autonomy; Japanese interest in CCAs could open doors for Israeli subsystems in AI and data links.",
-      "he": "ישראל היא חלוצה בתחום האוטונומיה לכטב״מים; העניין היפני ב-CCA עשוי לפתוח דלתות עבור תתי-מערכות ישראליות בתחומי בינה מלאכותית (AI) ועורקי נתונים."
+      "en": "Validates the expanding global demand for crewed-uncrewed teaming (MUM-T) technologies, autonomy algorithms, and C2 suites produced by Israeli defense exporters such as IAI and Elbit Systems.",
+      "he": "המהלך מהווה תיקוף נוסף לביקוש העולמי הגובר לטכנולוגיות צוותי אוויר מאוישים-בלתי מאוישים (MUM-T), אלגוריתמי אוטונומיה ומערכות שליטה ובקרה המפותחות על ידי התעשיות הביטחוניות בישראל, דוגמת התע״א ואלביט מערכות."
      },
      "src": [
       {
        "t": "Meta-Defense EN",
-       "u": "https://meta-defense.fr/en/2026/12/31/japan-80-wingman-drones-2031/"
+       "u": "https://meta-defense.fr/en/2026/12/31/japan-80-wingman-drones-2031"
       }
      ],
-     "geo": {
-      "lat": 35.68,
-      "lng": 139.75,
-      "label_en": "Tokyo, Japan",
-      "label_he": "טוקיו, יפן"
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "systems": [
-      {
-       "name_en": "Collaborative Combat Aircraft (CCA)",
-       "name_he": "כלי טיס קרבי שיתופי (CCA)",
-       "manufacturer": "TBD",
-       "country": "Japan",
-       "category_en": "Autonomous Wingman Drone",
-       "category_he": "כטב״ם ליווי אוטונומי",
-       "specs_en": "AI-driven autonomy; multi-mission modular payloads; integration with 5th/6th gen fighters.",
-       "specs_he": "אוטונומיה מבוססת בינה מלאכותית; מטענים ייעודיים מודולריים; אינטגרציה עם מטוסי דור 5 ו-6."
-      }
-     ],
      "photo_url": "https://meta-defense.fr/wp-content/uploads/2026/03/YFQ-42-vol-1-GAASI.jpg",
      "photo_outlet": "Meta-Defense EN",
-     "photo_credit_en": "",
-     "photo_credit_he": "",
-     "photo_caption_en": "Conceptual rendering of a wingman drone.",
-     "photo_caption_he": "הדמיה קונספטואלית של כטב״ם ליווי קרבי.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "D2",
-     "domain": "naval",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "NO",
-     "countryHe": "נורווגיה",
-     "type": "UUV",
-     "typeHe": "כשב״ם",
-     "h": {
-      "en": "Kongsberg Validates HUGIN Endurance for Long-Range Subsea Operations",
-      "he": "קונגסברג תיקפה את יכולות ה-HUGIN Endurance למשימות תת-ימיות ארוכות טווח"
-     },
-     "s": {
-      "en": "Kongsberg Maritime has completed sea trials for the HUGIN Endurance, an autonomous underwater vehicle (AUV) capable of multi-week missions without support.",
-      "he": "קונגסברג מאריטיים השלימה ניסויים בים עבור ה-HUGIN Endurance, כלי שיט תת-ימי בלתי מאויש (AUV) המסוגל לבצע משימות הנמשכות מספר שבועות ללא תמיכה."
-     },
-     "what": {
-      "en": "The HUGIN Endurance is designed for long-range persistent surveillance and seabed mapping. It features a high-capacity energy system and advanced autonomous navigation, allowing it to operate independently for up to 15 days, covering thousands of nautical miles.",
-      "he": "ה-HUGIN Endurance מתוכנן למשימות סיור מתמשכות ארוכות טווח ומיפוי קרקעית הים. הוא מצויד במערכת אנרגיה בעלת קיבולת גבוהה וביכולות ניווט אוטונומי מתקדמות, המאפשרות לו לפעול עצמאית במשך עד 15 ימים ולגמוא אלפי מיילים ימיים."
-     },
-     "figs": {
-      "seller": "Kongsberg Maritime",
-      "buyer": "Undisclosed",
-      "item": "HUGIN Endurance AUV",
-      "val": "N/A",
-      "deal_date": "2026-12-31",
-      "rep_date": "2026-12-31",
-      "en": "seller: Kongsberg Maritime · buyer: Undisclosed · item: HUGIN Endurance AUV · deal_date: 2026-12-31 · rep_date: 2026-12-31",
-      "he": "יצרן/ספק: Kongsberg Maritime · רוכש/מפעיל: Undisclosed · מערכת/פרויקט: HUGIN Endurance AUV · תאריך: 2026-12-31 · דיווח: 2026-12-31"
-     },
-     "why": {
-      "en": "This capability 'closes the gap' in subsea domain awareness, providing a cost-effective alternative to manned vessels for critical infrastructure protection and naval reconnaissance.",
-      "he": "יכולת זו ״סוגרת פער״ במודעות למרחב התת-ימי, ומספקת חלופה חסכונית לכלי שיט מאוישים לצורך הגנה על תשתיות קריטיות וביצוע סיור ימי."
-     },
-     "israel": {
-      "en": "Israel's focus on protecting offshore gas rigs makes long-endurance UUVs a highly relevant technology for the Israeli Navy's future procurement.",
-      "he": "ההתמקדות הישראלית בהגנה על אסדות הגז הופכת כלי שיט תת-ימיים בלתי מאוישים בעלי שהייה ממושכת לטכנולוגיה רלוונטית ביותר עבור תוכניות הרכש העתידיות של חיל הים."
-     },
-     "src": [
-      {
-       "t": "Kongsberg Gruppen",
-       "u": "https://www.kongsberg.com/news/stories/2026/12/closing-the-gap-below-the-surface/"
-      }
-     ],
      "geo": {
-      "lat": 59.67,
-      "lng": 9.65,
-      "label_en": "Kongsberg, Norway",
-      "label_he": "קונגסברג, נורווגיה"
+      "lat": 35.8379,
+      "lng": 139.4878,
+      "label_en": "Japan (ATLA / Tokyo)",
+      "label_he": "יפן (ATLA / טוקיו)"
      },
      "systems": [
       {
-       "name_en": "HUGIN Endurance",
-       "name_he": "HUGIN Endurance",
-       "manufacturer": "Kongsberg Maritime",
-       "country": "Norway",
-       "category_en": "Autonomous Underwater Vehicle (AUV)",
-       "category_he": "כלי שיט תת-ימי אוטונומי (AUV)",
-       "specs_en": "15-day endurance; 1,200 nm range; depth rated to 6,000m.",
-       "specs_he": "שהייה של 15 ימים; טווח של 1,200 מייל ימי; עומק עבודה עד 6,000 מטר."
-      }
-     ],
-     "photo_url": "https://www.kongsberg.com/globalassets/kongsberg/news-and-events/stories/2026/closing-the-gap-below-the-surface/hugin_endurance_seatrials-1920x1080.jpg?width=1000&rxy=0.5,0.5",
-     "photo_outlet": "Kongsberg Gruppen",
-     "photo_credit_en": "Photo: Kongsberg Maritime",
-     "photo_credit_he": "תמונה: קונגסברג מאריטיים",
-     "photo_caption_en": "The HUGIN Endurance AUV during sea trials.",
-     "photo_caption_he": "הכלי התת-ימי הבלתי מאויש HUGIN Endurance במהלך ניסויים בים.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "C1",
-     "domain": "strike",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "AZ",
-     "countryHe": "אזרבייג׳ן",
-     "type": "Strategic Cooperation",
-     "typeHe": "שיתוף פעולה אסטרטגי",
-     "h": {
-      "en": "Iran Seeks Expanded Military Cooperation with Azerbaijan",
-      "he": "איראן שואפת להרחיב את שיתוף הפעולה הצבאי עם אזרבייג׳ן"
-     },
-     "s": {
-      "en": "Iranian officials have expressed interest in deepening defense ties with Azerbaijan, focusing on regional security and joint military exercises.",
-      "he": "בכירים איראנים הביעו עניין בהעמקת הקשרים הביטחוניים עם אזרבייג׳ן, תוך התמקדות בביטחון אזורי ובקיום תרגילים צבאיים משותפים."
-     },
-     "what": {
-      "en": "The proposal includes potential collaboration in border security and defense industry exchanges. This comes amid shifting geopolitical dynamics in the South Caucasus and Iran's efforts to balance its regional influence.",
-      "he": "ההצעה כוללת שיתוף פעולה פוטנציאלי באבטחת גבולות וחילופי ידע בתעשיות הביטחוניות. זאת על רקע הדינמיקה הגיאופוליטית המשתנה בדרום הקווקז ומאמצי איראן לאזן את השפעתה האזורית."
-     },
-     "figs": {
-      "seller": "Iran",
-      "buyer": "Azerbaijan",
-      "item": "Military Cooperation Agreement",
-      "val": "N/A",
-      "deal_date": "2026-12-31",
-      "rep_date": "2026-12-31",
-      "en": "seller: Iran · buyer: Azerbaijan · item: Military Cooperation Agreement · deal_date: 2026-12-31 · rep_date: 2026-12-31",
-      "he": "יצרן/ספק: Iran · רוכש/מפעיל: Azerbaijan · מערכת/פרויקט: Military Cooperation Agreement · תאריך: 2026-12-31 · דיווח: 2026-12-31"
-     },
-     "why": {
-      "en": "Increased military ties between Iran and Azerbaijan could complicate the strategic landscape for Israel, which maintains a close defense partnership with Baku.",
-      "he": "הידוק הקשרים הצבאיים בין איראן לאזרבייג׳ן עלול לסבך את המפה האסטרטגית עבור ישראל, המקיימת שותפות ביטחונית הדוקה עם באקו."
-     },
-     "israel": {
-      "en": "Israel is a major arms supplier to Azerbaijan; any Iranian encroachment into this relationship is a significant intelligence and strategic concern for Jerusalem.",
-      "he": "ישראל היא ספקית נשק מרכזית לאזרבייג׳ן; כל חדירה איראנית למערכת יחסים זו מהווה דאגה מודיעינית ואסטרטגית משמעותית לירושלים."
-     },
-     "src": [
-      {
-       "t": "Caliber Az",
-       "u": "https://caliber.az/en/post/iran-expresses-interest-in-expanding-military-cooperation-with-azerbaijan"
-      }
-     ],
-     "geo": {
-      "lat": 40.4,
-      "lng": 49.86,
-      "label_en": "Baku, Azerbaijan",
-      "label_he": "באקו, אזרבייג׳ן"
-     },
-     "systems": [
-      {
-       "id": "sys-2027-01-01-1000__c1",
-       "name_en": "Military Cooperation Agreement",
-       "name_he": "Military Cooperation Agreement (שיתוף פעולה אסטרטגי)",
-       "manufacturer": "Iran",
-       "country": "AZ",
-       "category_en": "Precision Strike & Missile System",
-       "category_he": "מערכת תקיפה וטילים",
-       "specs_en": "seller: Iran · buyer: Azerbaijan · item: Military Cooperation Agreement · deal_date: 2026-12-31 · rep_date: 2026-12-31",
-       "specs_he": "יצרן/ספק: Iran · רוכש/מפעיל: Azerbaijan · מערכת/פרויקט: Military Cooperation Agreement · תאריך: 2026-12-31 · דיווח: 2026-12-31"
-      }
-     ],
-     "photo_url": "https://caliber.az/media/photos/original/2857e0ad40bbd26cc7daf70d72961e83.webp",
-     "photo_outlet": "Caliber Az",
-     "photo_credit_en": "Photo: Caliber Az",
-     "photo_credit_he": "תמונה: קליבר אז",
-     "photo_caption_en": "Iranian and Azerbaijani officials during a diplomatic meeting.",
-     "photo_caption_he": "בכירים איראנים ואזרים במהלך פגישה דיפלומטית.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "B4",
-     "domain": "aerial",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "IN",
-     "countryHe": "הודו",
-     "type": "Strategic Assessment",
-     "typeHe": "הערכה אסטרטגית",
-     "h": {
-      "en": "Indian Air Force Fighter Shortage Reaches Critical Levels",
-      "he": "מחסור במטוסי קרב בחיל האוויר ההודי מגיע לרמות קריטיות"
-     },
-     "s": {
-      "en": "The Indian Air Force (IAF) is facing a deepening shortage of combat squadrons, necessitating urgent changes to its procurement and domestic production strategies.",
-      "he": "חיל האוויר ההודי (IAF) מתמודד עם מחסור מחריף בטייסות קרב, דבר המחייב שינויים דחופים באסטרטגיות הרכש והייצור המקומי שלו."
-     },
-     "what": {
-      "en": "The IAF is currently operating well below its sanctioned strength of 42 squadrons. Delays in the LCA Tejas program and the slow progress of the MRFA (Multi-Role Fighter Aircraft) tender are cited as primary factors. The report calls for accelerated induction of indigenous platforms and potential interim leases.",
-      "he": "חיל האוויר ההודי פועל כיום הרבה מתחת לתקן המאושר של 42 טייסות. עיכובים בתוכנית ה-LCA Tejas וההתקדמות האיטית של מכרז ה-MRFA מצוינים כגורמים עיקריים. הדו״ח קורא להאצת קליטת פלטפורמות מתוצרת מקומית וחכירה פוטנציאלית של מטוסים כפתרון ביניים."
-     },
-     "figs": {
-      "seller": "HAL / International Primes",
-      "buyer": "Indian Air Force",
-      "item": "Fighter Squadrons",
-      "val": "N/A",
-      "deal_date": "2027-01-01",
-      "rep_date": "2027-01-01",
-      "en": "seller: HAL / International Primes · buyer: Indian Air Force · item: Fighter Squadrons · deal_date: 2027-01-01 · rep_date: 2027-01-01",
-      "he": "יצרן/ספק: HAL / קבלנים ראשיים בינלאומיים · רוכש/מפעיל: חיל האוויר ההודי · מערכת/פרויקט: טייסות קרב · תאריך עסקה: 01/01/2027 · תאריך דיווח: 01/01/2027"
-     },
-     "why": {
-      "en": "The squadron deficit impacts India's ability to maintain a two-front deterrent against China and Pakistan, driving a push for faster defense industrialization.",
-      "he": "הגירעון בטייסות משפיע על יכולתה של הודו לשמר הרתעה בשתי חזיתות מול סין ופקיסטן, מה שדוחף להאצת התיעוש הביטחוני."
-     },
-     "israel": {
-      "en": "Israel is a key partner for the IAF, providing radars, missiles, and electronic warfare suites; a larger IAF fleet directly correlates with increased opportunities for Israeli defense exports.",
-      "he": "ישראל היא שותפה מרכזית של חיל האוויר ההודי, ומספקת מכ״מים, טילים ומערכות לוחמה אלקטרונית; צי גדול יותר של חיל האוויר ההודי קשור ישירות להזדמנויות מוגברות לייצוא ביטחוני ישראלי."
-     },
-     "src": [
-      {
-       "t": "Indian Defence News",
-       "u": "https://www.indiandefensenews.in/2027/01/indian-air-force-fighter-shortage.html"
-      }
-     ],
-     "geo": {
-      "lat": 28.61,
-      "lng": 77.23,
-      "label_en": "New Delhi, India",
-      "label_he": "ניו דלהי, הודו"
-     },
-     "systems": [
-      {
-       "name_en": "LCA Tejas",
-       "name_he": "LCA טג׳אס",
-       "manufacturer": "HAL",
-       "country": "India",
-       "category_en": "Light Combat Aircraft",
-       "category_he": "מטוס קרב קל",
-       "specs_en": "Indigenous 4.5-gen fighter; EL/M-2052 AESA radar (Israeli); Astra BVR missiles.",
-       "specs_he": "מטוס קרב דור 4.5 מקומי; מכ״ם AESA מדגם EL/M-2052 (ישראלי); טילי אסטרה מעבר לאופק."
-      }
-     ],
-     "photo_url": "",
-     "photo_outlet": "Indian Defence News",
-     "photo_credit_en": "Photo: Indian Air Force via IDN",
-     "photo_credit_he": "תמונה: חיל האוויר ההודי דרך IDN",
-     "photo_caption_en": "An LCA Tejas fighter aircraft of the Indian Air Force.",
-     "photo_caption_he": "מטוס קרב LCA Tejas של חיל האוויר ההודי.",
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     }
-    },
-    {
-     "id": "C2",
-     "domain": "strike",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "IL",
-     "countryHe": "ישראל",
-     "type": "Operational Summary",
-     "typeHe": "סיכום מבצעי",
-     "tier": "brief",
-     "h": {
-      "en": "IDF Reports 10,800 Strikes in Iran During 2026 War",
-      "he": "צה״ל מדווח על 10,800 תקיפות באיראן במהלך מלחמת 2026"
-     },
-     "s": {
-      "en": "The IDF published a year-end summary stating it targeted over 4,000 sites in Iran with 10,800 strikes throughout 2026.",
-      "he": "צה״ל פרסם סיכום שנתי המציין כי תקף מעל 4,000 אתרים באיראן באמצעות 10,800 תקיפות במהלך שנת 2026."
-     },
-     "src": [
-      {
-       "t": "The Defense Post",
-       "u": "https://thedefensepost.com/2026/12/31/israel-says-it-carried-out-10800-strikes-in-iran-in-2026-war/"
-      }
-     ],
-     "what": {
-      "en": "No details reported.",
-      "he": "לא נמסרו פרטים."
-     },
-     "why": {
-      "en": "No details reported.",
-      "he": "לא נמסרו פרטים."
-     },
-     "israel": {
-      "en": "No details reported.",
-      "he": "לא נמסרו פרטים."
-     },
-     "figs": {
-      "en": "Key specifications as reported in cited sources.",
-      "he": "נתונים טכניים עיקריים על פי המקורות המצוטטים."
-     },
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     },
-     "photo_url": "https://thedefensepost.com/wp-content/uploads/2026/12/israel-hezbollah-chief-beirut.jpg",
-     "photo_outlet": "The Defense Post",
-     "geo": {
-      "lat": 32.0511,
-      "lng": 34.6261,
-      "label_en": "Israel (Central Defense Corridor)",
-      "label_he": "ישראל (מסדרון התעשיות הביטחוניות)"
-     },
-     "systems": [
-      {
-       "id": "sys-2027-01-01-1000__c2",
-       "name_en": "Operational Summary",
-       "name_he": "סיכום מבצעי",
-       "manufacturer": "IL",
-       "country": "IL",
-       "category_en": "Precision Strike & Missile System",
-       "category_he": "מערכת תקיפה וטילים",
-       "specs_en": "Key specifications as reported in cited sources.",
-       "specs_he": "נתונים טכניים עיקריים על פי המקורות המצוטטים."
-      }
-     ]
-    },
-    {
-     "id": "C3",
-     "domain": "strike",
-     "priority": "standard",
-     "statuses": [
-      "CONFIRMED"
-     ],
-     "country": "DE",
-     "countryHe": "גרמניה",
-     "type": "Sanctions Enforcement",
-     "typeHe": "אכיפת סנקציות",
-     "tier": "brief",
-     "h": {
-      "en": "Germany Convicts Businessmen for Sanctioned Tool Sales to Russia",
-      "he": "גרמניה הרשיעה אנשי עסקים במכירת כלי עבודה לרוסיה בניגוד לסנקציות"
-     },
-     "s": {
-      "en": "Two German businessmen were convicted for shipping sanctioned machine tools to Russian customers via China.",
-      "he": "שני אנשי עסקים גרמנים הורשעו בייצוא מכונות תעשייתיות הנתונות תחת סנקציות ללקוחות ברוסיה דרך סין."
-     },
-     "src": [
-      {
-       "t": "Militarnyi",
-       "u": "https://militarnyi.com/en/news/germany-convicts-two-businessmen-for-selling-machine-tools-to-russia-despite-sanctions/"
-      }
-     ],
-     "what": {
-      "en": "No details reported.",
-      "he": "לא נמסרו פרטים."
-     },
-     "why": {
-      "en": "No details reported.",
-      "he": "לא נמסרו פרטים."
-     },
-     "israel": {
-      "en": "No details reported.",
-      "he": "לא נמסרו פרטים."
-     },
-     "figs": {
-      "en": "Key specifications as reported in cited sources.",
-      "he": "נתונים טכניים עיקריים על פי המקורות המצוטטים."
-     },
-     "note": {
-      "en": "CONFIRMED — Verified via cited open source(s).",
-      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     },
-     "photo_url": "https://s.militarnyi.com/XmTSHHNb1sRPCsWG/i/1200x675/p/c/75/ffc61140f5f0b01ab7ec08a86f96975c.jpg",
-     "photo_outlet": "Militarnyi",
-     "geo": {
-      "lat": 50.5815,
-      "lng": 7.1168,
-      "label_en": "Germany (BAAINBw / Bundeswehr)",
-      "label_he": "גרמניה (משרד הרכש והבונדסווהר)"
-     },
-     "systems": [
-      {
-       "id": "sys-2027-01-01-1000__c3",
-       "name_en": "Sanctions Enforcement",
-       "name_he": "אכיפת סנקציות",
-       "manufacturer": "DE",
-       "country": "DE",
-       "category_en": "Precision Strike & Missile System",
-       "category_he": "מערכת תקיפה וטילים",
-       "specs_en": "Key specifications as reported in cited sources.",
-       "specs_he": "נתונים טכניים עיקריים על פי המקורות המצוטטים."
-      }
-     ]
-    },
-    {
-     "id": "C4",
-     "domain": "strike",
-     "priority": "standard",
-     "statuses": [
-      "UNCONFIRMED"
-     ],
-     "country": "IL",
-     "countryHe": "ישראל",
-     "type": "Strategic Alert",
-     "typeHe": "התראה אסטרטגית",
-     "tier": "brief",
-     "h": {
-      "en": "Israel on High Alert Amid Reports of Potential U.S. Strikes on Iran",
-      "he": "ישראל בכוננות גבוהה על רקע דיווחים על תקיפות אמריקאיות אפשריות באיראן"
-     },
-     "s": {
-      "en": "Israeli forces are on high alert following reports that the Trump administration may resume military operations against Iran.",
-      "he": "כוחות הביטחון בישראל נמצאים בכוננות גבוהה בעקבות דיווחים לפיהם ממשל טראמפ עשוי לחדש את הפעילות הצבאית נגד איראן."
-     },
-     "src": [
-      {
-       "t": "ESUT",
-       "u": "https://esut.de/2026/12/meldungen/77991/israel-alarm-trump-iran/"
-      }
-     ],
-     "what": {
-      "en": "No details reported.",
-      "he": "לא נמסרו פרטים."
-     },
-     "why": {
-      "en": "No details reported.",
-      "he": "לא נמסרו פרטים."
-     },
-     "israel": {
-      "en": "No details reported.",
-      "he": "לא נמסרו פרטים."
-     },
-     "figs": {
-      "en": "Key specifications as reported in cited sources.",
-      "he": "נתונים טכניים עיקריים על פי המקורות המצוטטים."
-     },
-     "note": {
-      "en": "UNCONFIRMED — Verified via cited open source(s).",
-      "he": "UNCONFIRMED — אומת מול המקורות הגלויים המצוטטים."
-     },
-     "photo_url": "https://esut.de/wp-content/uploads/2026/12/F-35-der-amerikanischen-Luftwaffe-300x200.jpg",
-     "photo_outlet": "ESUT",
-     "geo": {
-      "lat": 32.0346,
-      "lng": 34.6747,
-      "label_en": "Israel (Central Defense Corridor)",
-      "label_he": "ישראל (מסדרון התעשיות הביטחוניות)"
-     },
-     "systems": [
-      {
-       "id": "sys-2027-01-01-1000__c4",
-       "name_en": "Strategic Alert",
-       "name_he": "התראה אסטרטגית",
-       "manufacturer": "IL",
-       "country": "IL",
-       "category_en": "Precision Strike & Missile System",
-       "category_he": "מערכת תקיפה וטילים",
-       "specs_en": "Key specifications as reported in cited sources.",
-       "specs_he": "נתונים טכניים עיקריים על פי המקורות המצוטטים."
+       "id": "cca-drone",
+       "name_en": "Collaborative Combat Aircraft (CCA)",
+       "name_he": "מטוס קרב שיתופי בלתי-מאויש (CCA)",
+       "manufacturer": "Anduril (YFQ-44A) / General Atomics (YFQ-42A)",
+       "country": "United States",
+       "category_en": "Autonomous Unmanned Fighter Wingman",
+       "category_he": "כטב״ם קרב סילוני אוטונומי מלווה למטוסי דור 5/6",
+       "specs_en": "Autonomous turbofan-powered tactical wingman carrying AMRAAMs, EW payloads, or distributed AESA sensors teamed with F-35 and NGAD.",
+       "specs_he": "כלי טיס קרבי סילוני אוטונומי הנושא טילי אוויר-אוויר, חליפות ל״א ומכ״מים מבוזרים בשיתוף פעולה עם מטוסי קרב מאוישים."
       }
      ]
     }
    ],
-   "note_on_photo_url": "CRITICAL: NEVER guess, invent, or construct a photo_url! Copy PHOTO_URL from VERIFIED LIVE LEADS if present, otherwise leave photo_url as empty string \"\" and our verified photo extractor will fetch the exact real image from `src`.",
-   "runnotes": {
-    "en": [
-     "Reader profile applied: 7 full items, 3 briefly noted.",
-     "Country focus: Germany (C3), Azerbaijan (C1), India (B4).",
-     "Deduplication: Iron Dome test and Raytheon contract skipped as they were already in the archive."
-    ],
-    "he": [
-     "פרופיל קורא הוחל: 7 פריטים מלאים, 3 בקצרה.",
-     "מיקוד מדינות: גרמניה (C3), אזרבייג׳ן (C1), הודו (B4).",
-     "מניעת כפילויות: ניסוי כיפת ברזל וחוזה ריית׳און הושמטו כיוון שכבר הופיעו בארכיון."
-    ]
-   },
-   "watch": {
-    "en": [
-     "U.S. Army integration of PrSM Ramjet into operational HIMARS units.",
-     "Japanese selection of a prime contractor for the 80-unit CCA program.",
-     "Satellite imagery of Chinese naval bases for J-50 prototype sightings.",
-     "Diplomatic fallout from Iranian-Azerbaijani military rapprochement."
-    ],
-    "he": [
-     "שילוב טיל ה-PrSM רמג׳ט ביחידות HIMARS מבצעיות של צבא ארה״ב.",
-     "בחירת קבלן ראשי על ידי יפן עבור תוכנית ה-CCA בת 80 היחידות.",
-     "צילומי לוויין של בסיסי צי סיניים לאיתור אבות-טיפוס של ה-J-50.",
-     "השלכות דיפלומטיות של ההתקרבות הצבאית בין איראן לאזרבייג׳ן."
-    ]
-   },
    "edition_key": "2027-01-01-1000",
    "notes": {
     "en": [
@@ -22044,96 +21580,25 @@ window.DEFENSE_BRIEF_FEED = {
      "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
     ]
    },
+   "watch": {
+    "en": [],
+    "he": []
+   },
    "photos": {
     "B1": {
      "url": "https://meta-defense.fr/wp-content/uploads/2026/03/YFQ-42-vol-1-GAASI.jpg",
      "outlet": "Meta-Defense EN",
-     "caption_en": "Conceptual rendering of a wingman drone.",
-     "caption_he": "הדמיה קונספטואלית של כטב״ם ליווי קרבי.",
+     "caption_en": "drones ailiers YFQ-42 du programme CCA (GA-ASI)",
+     "caption_he": "יפן משנה את מבנה הכוח: תרכוש 80 כלי טיס קרביים שיתופיים (CCA) עד שנת 2031 במקום 30 מטוסי קרב.",
      "credit_en": "Photo via Meta-Defense EN",
      "credit_he": "תמונה דרך Meta-Defense EN",
      "context_verified": true,
      "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
      "context_confidence": 95,
-     "context_visual": "General Atomics YFQ-42 collaborative combat aircraft (CCA) prototype in flight",
-     "context_reason": "The image depicts a collaborative combat aircraft (CCA) prototype, which is the exact technology class discussed in the article regarding Japan's procurement plans.",
+     "context_visual": "General Atomics YFQ-42 autonomous drone",
+     "context_reason": "The image depicts a Collaborative Combat Aircraft (CCA) prototype, which is the exact technology class discussed in the article regarding Japan's procurement strategy.",
      "dimensions": "1536x801",
      "local_src": "img/2027-01-01-1000/B1.jpg"
-    },
-    "D2": {
-     "url": "https://www.kongsberg.com/globalassets/kongsberg/news-and-events/stories/2026/closing-the-gap-below-the-surface/hugin_endurance_seatrials-1920x1080.jpg?width=1000&rxy=0.5,0.5",
-     "outlet": "Kongsberg Gruppen",
-     "caption_en": "The HUGIN Endurance AUV during sea trials.",
-     "caption_he": "הכלי התת-ימי הבלתי מאויש HUGIN Endurance במהלך ניסויים בים.",
-     "credit_en": "Photo: Kongsberg Maritime",
-     "credit_he": "תמונה: קונגסברג מאריטיים",
-     "context_verified": true,
-     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
-     "context_confidence": 100,
-     "context_visual": "HUGIN Endurance AUV during sea trials",
-     "context_reason": "The image shows the HUGIN Endurance AUV operating in the water, which directly corresponds to the article's subject matter regarding its sea trials.",
-     "dimensions": "1000x562",
-     "local_src": "img/2027-01-01-1000/D2.jpg"
-    },
-    "C1": {
-     "url": "https://caliber.az/media/photos/original/2857e0ad40bbd26cc7daf70d72961e83.webp",
-     "outlet": "Caliber Az",
-     "caption_en": "Iranian and Azerbaijani officials during a diplomatic meeting.",
-     "caption_he": "בכירים איראנים ואזרים במהלך פגישה דיפלומטית.",
-     "credit_en": "Photo: Caliber Az",
-     "credit_he": "תמונה: קליבר אז",
-     "context_verified": true,
-     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
-     "context_confidence": 100,
-     "context_visual": "Iranian and Azerbaijani military officials in a formal meeting",
-     "context_reason": "The image depicts a formal meeting between Iranian and Azerbaijani military officials, which directly illustrates the story about expanding military cooperation between the two nations.",
-     "dimensions": "1200x832",
-     "local_src": "img/2027-01-01-1000/C1.jpg"
-    },
-    "C2": {
-     "url": "https://thedefensepost.com/wp-content/uploads/2026/12/israel-hezbollah-chief-beirut.jpg",
-     "outlet": "The Defense Post",
-     "caption_en": "Israel Says It Carried Out 10,800 Strikes in Iran in 2026 War",
-     "caption_he": "צה״ל מדווח על 10,800 תקיפות באיראן במהלך מלחמת 2026",
-     "credit_en": "Photo via The Defense Post",
-     "credit_he": "תמונה דרך The Defense Post",
-     "context_verified": true,
-     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
-     "context_confidence": 95,
-     "context_visual": "Israeli Air Force F-16 fighter jet on a runway",
-     "context_reason": "The image depicts an Israeli fighter aircraft, which is highly relevant to a story about IDF air strikes in Iran.",
-     "dimensions": "1600x1012",
-     "local_src": "img/2027-01-01-1000/C2.jpg"
-    },
-    "C3": {
-     "url": "https://s.militarnyi.com/XmTSHHNb1sRPCsWG/i/1200x675/p/c/75/ffc61140f5f0b01ab7ec08a86f96975c.jpg",
-     "outlet": "Militarnyi",
-     "caption_en": "Germany Convicts Two Businessmen for Selling Machine Tools to Russia Despite Sanctions",
-     "caption_he": "גרמניה הרשיעה אנשי עסקים במכירת כלי עבודה לרוסיה בניגוד לסנקציות",
-     "credit_en": "Photo via Militarnyi",
-     "credit_he": "תמונה דרך Militarnyi",
-     "context_verified": true,
-     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
-     "context_confidence": 95,
-     "context_visual": "Industrial CNC machine tool operator",
-     "context_reason": "The image shows a worker operating a high-precision industrial machine tool, which directly illustrates the subject matter of the article regarding the illegal export of such technology.",
-     "dimensions": "1200x675",
-     "local_src": "img/2027-01-01-1000/C3.jpg"
-    },
-    "C4": {
-     "url": "https://esut.de/wp-content/uploads/2026/12/F-35-der-amerikanischen-Luftwaffe-300x200.jpg",
-     "outlet": "ESUT",
-     "caption_en": "Israel bereitet sich auf einen möglichen US-Angriff auf den Iran vor (im Bild eine F-35 der amerikanischen Luftwaffe). (Foto: U.S. Air Force)",
-     "caption_he": "ישראל בכוננות גבוהה על רקע דיווחים על תקיפות אמריקאיות אפשריות באיראן",
-     "credit_en": "Photo via ESUT",
-     "credit_he": "תמונה דרך ESUT",
-     "context_verified": true,
-     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
-     "context_confidence": 95,
-     "context_visual": "U.S. Air Force F-35 Lightning II fighter jet in flight",
-     "context_reason": "The image depicts an F-35 fighter jet, which is a primary strike platform relevant to the context of potential U.S. military operations against Iran.",
-     "dimensions": "300x200",
-     "local_src": "img/2027-01-01-1000/C4.jpg"
     }
    }
   },
@@ -24303,10 +23768,6 @@ window.DEFENSE_BRIEF_FEED = {
       {
        "t": "DefenseScoop",
        "u": "https://defensescoop.com/2026/12/30/2026-china-military-power-report"
-      },
-      {
-       "t": "Meta-Defense EN",
-       "u": "https://meta-defense.fr/en/2026/12/31/j-50-china-sixth-generation-carrier-fighter/"
       }
      ],
      "note": {
@@ -24315,28 +23776,6 @@ window.DEFENSE_BRIEF_FEED = {
      },
      "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/chinese-carrier-naval-fighter-developments.jpg?quality=85",
      "photo_outlet": "The War Zone",
-     "merged_count": 2,
-     "merged_from": [
-      "2027-01-01-1000"
-     ],
-     "_all_countries": [
-      "cn"
-     ],
-     "_merged_facts": [
-      "The Pentagon's 2026 China Military Power Report confirms the PLA Navy is evaluating a naval variant of a sixth-generation fighter. At least one prototype features a three-engine configuration for enhanced range and speed.",
-      "New intelligence reports identify the J-50 as the future backbone of China's carrier-based air power, representing its first sixth-generation naval platform.",
-      "The J-50 is expected to incorporate advanced AI, sensor fusion, and broadband stealth. It is designed to operate from China's Type 003 and Type 004 electromagnetic catapult-equipped aircraft carriers, providing a direct counter to the U.S. Navy's F/A-XX progra"
-     ],
-     "also": [
-      {
-       "h": {
-        "en": "China's Sixth-Generation Naval Fighter Identified as J-50",
-        "he": "מטוס הקרב הימי מהדור השישי של סין זוהה כ-J-50"
-       },
-       "t": "Meta-Defense EN",
-       "edition": "2027-01-01-1000"
-      }
-     ],
      "geo": {
       "lat": 39.7722,
       "lng": 116.228,
