@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2027-01-01-1000",
+ "updated_at": "2027-01-01-1800",
  "dates": [
+  "2027-01-01-1800",
   "2027-01-01-1000",
   "2027-01-01-0600",
   "2026-12-31-2200",
@@ -21478,6 +21479,217 @@
   }
  ],
  "digests": {
+  "2027-01-01-1800": {
+   "date": "2027-01-01",
+   "slot": "1800",
+   "wstart": "2027-01-01T12:02:00Z",
+   "wend": "2027-01-01T16:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Brazilian Army evaluates bids from Israeli firms IAI and Rafael alongside Diehl, MBDA, and Aselsan for a major medium-range air defense procurement program.",
+      "US State Department approves a potential USD 12 billion Foreign Military Sale of a space-based ballistic missile warning and communications satellite system to Saudi Arabia.",
+      "Indian space technology startup Agnikul Cosmos has unveiled its Agnibaan hop demonstrator to validate reusable rocket vertical takeoff and landing capabilities."
+     ],
+     "he": [
+      "צבא ברזיל בוחן הצעות של החברות הישראליות תע״א ורפאל לצד דיל, MBDA ואסלסאן במסגרת מכרז הצטיידות במערכות הגנה אווירית לטווח בינוני.",
+      "מחלקת המדינה של ארה״ב אישרה עסקת מכירה צבאית פוטנציאלית (FMS) לסעודיה לרכישת מערכת לווייני התרעה מוקדמת מפני טילים בליסטיים בשווי 12 מיליארד דולר.",
+      "חברת הזנק (סטארטאפ) בתחום החלל ההודית Agnikul Cosmos חשפה את דגם הניסוי Agnibaan Hop לבחינת טכנולוגיות המראה ונחיתה אנכית עבור רקטות לשימוש חוזר."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "BR",
+     "countryHe": "ברזיל",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "Five Global Bidders Compete for Brazilian Army Medium-Range Air Defense Contract",
+      "he": "חמישה מתמודדים בינלאומיים מתחרים על חוזה ההגנה האווירית לטווח בינוני של צבא ברזיל"
+     },
+     "s": {
+      "en": "The Brazilian Army is evaluating bids from German, Israeli, European, and Turkish defense manufacturers for a medium-range air defense system contract, with a winner expected in H1 2027. Bidders include IAI (Barak MX), Diehl Defence (IRIS-T SLM), MBDA/Leonardo (EMADS), an EDGE/Rafael consortium (SPYDER-MR), and Aselsan (HİSAR-O+).",
+      "he": "צבא ברזיל בוחן הצעות של יצרניות ביטחוניות מגרמניה, ישראל, אירופה וטורקיה לחוזה הצטיידות במערכות הגנה אווירית לטווח בינוני, כאשר בחירת הזוכה צפויה במחצית הראשונה של 2027. המתחרות הן תע״א (Barak MX), דיל דיפנס (IRIS-T SLM), קונסורציום EDGE/רפאל (SPYDER-MR), MBDA/ליאונרדו (EMADS) ואסלסאן (HİSAR-O+)."
+     },
+     "what": {
+      "en": "Following a market survey by the Brazilian Army's Logistics Command, proposals were submitted by October 23, 2026, for a program to replace legacy Roland 2 air defense systems mounted on Marder 1A2 IFV chassis. Brazil seeks three batteries (comprising one command battery and two firing batteries) totaling eight launchers, a radar station, support vehicles, and an operational simulator. A core requirement mandates integrating the system's command center with the Brazilian Link-BR2 data link and existing army tactical communications.",
+      "he": "בעקבות סקר שוק שביצעה מפקדת הלוגיסטיקה של צבא ברזיל, הוגשו הצעות מחיר עד 23 באוקטובר 2026 לתכנית שנועדה להחליף את מערכות ה-Roland 2 הישנות המותקנות על נגמ״שי Marder 1A2. ברזיל מבקשת לרכוש שלוש סוללות (הכוללות סוללת מפקדה אחת ושתי סוללות אש) המכילות סך הכל 8 משגרים, תחנת מכ״ם, רכבי סיוע ומאמן מבצעי. דרישת סף מרכזית היא שילוב מרכז השליטה של המערכת עם ערוץ הנתונים הברזילאי Link-BR2 ועם ציוד התקשורת הקיים בצבא."
+     },
+     "figs": {
+      "val": "Undisclosed",
+      "buyer": "Brazilian Army Logistics Command",
+      "seller": "IAI, Rafael/EDGE, Diehl Defence, MBDA/Leonardo, Aselsan",
+      "item": "3 Air Defense Batteries (8 launchers, radar station, support vehicles, simulator)",
+      "en": "Scope: 3 batteries (1 command, 2 firing) with 8 launchers, radar station, support vehicles, and simulator; decision expected H1 2027.",
+      "he": "היקף: 3 סוללות (סוללת מפקדה 1 ו-2 סוללות אש) הכוללות 8 משגרים, תחנת מכ״ם, רכבי סיוע ומאמן מבצעי; ההחלטה צפויה במחצית הראשונה של 2027."
+     },
+     "why": {
+      "en": "This procurement highlights the intensifying global competition in medium-range surface-to-air missile systems as nations modernize ground-based air defenses against evolving aerial and missile threats.",
+      "he": "רכישה זו מדגישה את התחרות העולמית הגוברת בתחום מערכות הטילים נגד מטוסים לטווח בינוני, כאשר מדינות פועלות למודרניזציה של מערכי ההגנה האווירית הקרקעית מול איומים אוויריים וטיליים מתפתחים."
+     },
+     "israel": {
+      "en": "Israel Aerospace Industries (IAI) and Rafael (in partnership with UAE's EDGE) are directly competing for a major South American defense contract with their combat-proven Barak MX and SPYDER-MR systems.",
+      "he": "התעשייה האווירית (תע״א) וחברת רפאל (בשיתוף פעולה עם קונצרן EDGE מאיחוד האמירויות) מתחרות באופן ישיר על חוזה ביטחוני משמעותי בדרום אמריקה עם מערכות ה-Barak MX וה-SPYDER-MR המוכחות מבצעית."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/iris-t-slm-barak-mx-emads-spyder-and-hisar-o-compete-for-brazilian-army-air-defence-contract"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/10/Switzerland-shortlists-Barak-MX-and-SAMP_T-NG-for-additional-air-defence-system.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "geo": {
+      "lat": 32.116,
+      "lng": 34.5994,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "sys-2027-01-01-1800__a1",
+       "name_en": "3 Air Defense Batteries (8 launchers, radar station, support vehicles, simulator)",
+       "name_he": "3 Air Defense Batteries (8 launchers, radar station, support vehicles, simulator) (הגנה אווירית)",
+       "manufacturer": "IAI, Rafael/EDGE, Diehl Defence, MBDA/Leonardo, Aselsan",
+       "country": "BR",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Scope: 3 batteries (1 command, 2 firing) with 8 launchers, radar station, support vehicles, and simulator; decision expected H1 2027.",
+       "specs_he": "היקף: 3 סוללות (סוללת מפקדה 1 ו-2 סוללות אש) הכוללות 8 משגרים, תחנת מכ״ם, רכבי סיוע ומאמן מבצעי; ההחלטה צפויה במחצית הראשונה של 2027."
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Reusable Rocket / Propulsion",
+     "typeHe": "טכנולוגיית רקטות / הנעה",
+     "h": {
+      "en": "Agnikul Unveils Agnibaan Hop Demonstrator for Reusable Rocket Landing Tests",
+      "he": "Agnikul חושפת את דגם הניסוי Agnibaan Hop לבחינת נחיתה חוזרת של רקטות"
+     },
+     "s": {
+      "en": "Indian aerospace startup Agnikul Cosmos has unveiled its Agnibaan hop demonstrator designed to test controlled vertical takeoff and landing capabilities for reusable rocket stages. The platform enters India's competition for sovereign reusable launch technology alongside ISRO initiatives.",
+      "he": "חברת ההזנק (סטארטאפ) ההודית Agnikul Cosmos חשפה את פלטפורמת הניסוי Agnibaan Hop המיועדת לבחון יכולות המראה ונחיתה אנכית מבוקרת עבור שלבי רקטות לשימוש חוזר. הפלטפורמה מצטרפת למאמץ ההודי לפיתוח טכנולוגיות שיגור רב-פעמיות לצד תוכניות סוכנות החלל ISRO."
+     },
+     "what": {
+      "en": "Agnikul Cosmos unveiled the Agnibaan Hop demonstrator, a testbed designed for low-altitude flight tests and autonomous guidance to achieve precise vertical landings. The development targets reusable first-stage rocket architectures, competing directly in India's emerging private and public reusable space launch ecosystem.",
+      "he": "חברת Agnikul Cosmos חשפה את דגם הניסוי Agnibaan Hop, פלטפורמת בחינה המיועדת לטיסות ניסוי בגובה נמוך והנחיה אוטונומית להשגת נחיתה אנכית מדויקת. הפיתוח מיועד לארכיטקטורת שלב ראשון לשימוש חוזר ברקטות שיגור, ומתחרה במערך השיגור הרב-פעמי המתפתח בהודו."
+     },
+     "figs": {
+      "en": "Contract value: Not disclosed. Quantities: 1 demonstrator vehicle. Seller: Agnikul Cosmos. Buyer: Internal R&D / Indian space launch sector.",
+      "he": "שווי חוזה: לא פורסם. כמות: כלי ניסוי יחיד. מוכר: Agnikul Cosmos. קונה: מחקר ופיתוח פנימי / מגזר החלל ההודי.",
+      "val": "Not disclosed",
+      "buyer": "Internal R&D / Indian Space Sector",
+      "seller": "Agnikul Cosmos",
+      "item": "Agnibaan Hop Demonstrator"
+     },
+     "why": {
+      "en": "Developing sovereign reusable vertical-landing rocket propulsion reduces launch economics and holds dual-use strategic relevance for rapid space payload insertion.",
+      "he": "פיתוח הנעה רקטית לשימוש חוזר המבוססת על נחיתה אנכית מוזיל את עלויות השיגור ובעל משמעות אסטרטגית דו-שימושית לשיגור מהיר של מטעדים לחלל."
+     },
+     "israel": {
+      "en": "Advancements in India's private aerospace and propulsion sector offer potential strategic alignment for Israeli defense and commercial space tech partners.",
+      "he": "התקדמות מגזר האווירונאוטיקה וההנעה הפרטי בהודו מהווה פוטנציאל לשיתופי פעולה אסטרטגיים מול תעשיות החלל והביטחון בישראל."
+     },
+     "src": [
+      {
+       "t": "Indian Defence News",
+       "u": "https://www.indiandefensenews.in/2027/01/agnikul-unveils-agnibaan-hop.html"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjO4JMyw_TTXTnQ0kxWtxLM2_19okuJth7GDOl8vqpNd58813T0O_Ujtf6jN-wEXjXBkZMiL5XC5SjYy8d0-jNR8xdg3qsMBhLTs6FxSFaR_wfH-92tA7Vedbm8GfRfTI8MwccigHkYDXXvkiO_Xq05q-JEOOggV4ny3LTapYDD0GLAcqTznD_Dz15PKZI/w220-h400/Agnikul_Reusable_Rocket_Stage_Large.jpg",
+     "photo_outlet": "Indian Defence News",
+     "geo": {
+      "lat": 28.5827,
+      "lng": 77.1148,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2027-01-01-1800__c1",
+       "name_en": "Agnibaan Hop Demonstrator",
+       "name_he": "Agnibaan Hop Demonstrator (טכנולוגיית רקטות / הנעה)",
+       "manufacturer": "Agnikul Cosmos",
+       "country": "IN",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Contract value: Not disclosed. Quantities: 1 demonstrator vehicle. Seller: Agnikul Cosmos. Buyer: Internal R&D / Indian space launch sector.",
+       "specs_he": "שווי חוזה: לא פורסם. כמות: כלי ניסוי יחיד. מוכר: Agnikul Cosmos. קונה: מחקר ופיתוח פנימי / מגזר החלל ההודי."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2027-01-01-1800",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "A1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/10/Switzerland-shortlists-Barak-MX-and-SAMP_T-NG-for-additional-air-defence-system.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Switzerland has narrowed its choice of an additional longer-range air defence system to Barak MX and SAMP/T NG while retaining its Patriot order. The government wants to expand the area under protection and reduce dependence on one supplier or supply chain.",
+     "caption_he": "חמישה מתמודדים בינלאומיים מתחרים על חוזה ההגנה האווירית לטווח בינוני של צבא ברזיל",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Barak MX air defense system missile launch",
+     "context_reason": "The image depicts the Barak MX system, which is explicitly listed as one of the primary bidders in the story, making it highly relevant despite the caption referencing a different country.",
+     "dimensions": "1200x739",
+     "local_src": "img/2027-01-01-1800/A1.jpg"
+    },
+    "C1": {
+     "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjO4JMyw_TTXTnQ0kxWtxLM2_19okuJth7GDOl8vqpNd58813T0O_Ujtf6jN-wEXjXBkZMiL5XC5SjYy8d0-jNR8xdg3qsMBhLTs6FxSFaR_wfH-92tA7Vedbm8GfRfTI8MwccigHkYDXXvkiO_Xq05q-JEOOggV4ny3LTapYDD0GLAcqTznD_Dz15PKZI/w220-h400/Agnikul_Reusable_Rocket_Stage_Large.jpg",
+     "outlet": "Indian Defence News",
+     "caption_en": "Agnikul Unveils Agnibaan Hop Demonstrator for Reusable Rocket Landing Tests",
+     "caption_he": "Agnikul חושפת את דגם הניסוי Agnibaan Hop לבחינת נחיתה חוזרת של רקטות",
+     "credit_en": "Photo via Indian Defence News",
+     "credit_he": "תמונה דרך Indian Defence News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Agnikul Cosmos Agnibaan hop demonstrator rocket stage with engineers",
+     "context_reason": "The image directly depicts the specific hardware mentioned in the headline and summary, showing the Agnibaan hop demonstrator alongside the development team.",
+     "dimensions": "220x400",
+     "local_src": "img/2027-01-01-1800/C1.jpg"
+    }
+   }
+  },
   "2027-01-01-1000": {
    "date": "2027-01-01",
    "slot": "1000",
@@ -41895,6 +42107,10 @@
       {
        "t": "Defense Mirror",
        "u": "https://www.defensemirror.com/news/42587"
+      },
+      {
+       "t": "Defence24",
+       "u": "https://defence24.com/defence-policy/saudi-arabia-wants-missile-warning-satellites-how-much-time-could-it-gain"
       }
      ],
      "note": {
@@ -41903,6 +42119,28 @@
      },
      "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2025/02/Screenshot-2025-02-26-at-12.01.23 PM-e1740589957405-1024x575.png",
      "photo_outlet": "Breaking Defense",
+     "merged_count": 2,
+     "merged_from": [
+      "2027-01-01-1800"
+     ],
+     "_all_countries": [
+      "sa"
+     ],
+     "_merged_facts": [
+      "The U.S. Department of State cleared a potential USD 12 billion Foreign Military Sale to Saudi Arabia for a space-based ballistic missile warning and satellite communications network. The system leverages space-based infrared sensors to detect missile launch thermal signatures and provide early warning against Iranian and Houthi strike threats.",
+      "The US State Department has cleared a potential Foreign Military Sale to Saudi Arabia for a space-based ballistic missile warning and satellite communications package valued at up to USD 12 billion. The system aims to significantly enhance early warning timelines against theater ballistic missile strikes.",
+      "Under notification 26-107 sent to the US Congress, the package encompasses space-based infrared/early warning capabilities, secure communications equipment, software, ground infrastructure, technical support, and personnel training. The prime contractor will b"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "US Approves $12 Billion Ballistic Missile Warning Satellite Package for Saudi Arabia",
+        "he": "ארה״ב אישרה עסקת לווייני התרעה מוקדמת מפני טילים בליסטיים לסעודיה בהיקף 12 מיליארד דולר"
+       },
+       "t": "Defence24",
+       "edition": "2027-01-01-1800"
+      }
+     ],
      "geo": {
       "lat": 24.5209,
       "lng": 46.5935,
