@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2026-12-31-2200",
+ "updated_at": "2027-01-01-0600",
  "dates": [
+  "2027-01-01-0600",
   "2026-12-31-2200",
   "2026-12-31-1800",
   "2026-12-31-1400",
@@ -21476,6 +21477,255 @@
   }
  ],
  "digests": {
+  "2027-01-01-0600": {
+   "date": "2027-01-01",
+   "slot": "0600",
+   "wstart": "2026-12-31T20:03:00Z",
+   "wend": "2027-01-01T04:03:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "The Czech Ministry of Defence signed a contract with Diehl Defence to procure IRIS-T short-range air-to-air missiles for its JAS-39 Gripen fighter fleet.",
+      "Brazil signed a contract amendment with Saab to expand its operational fleet of Gripen E/F multirole fighters beyond its original 36-aircraft order.",
+      "Germany finalized a landmark $4.9 billion G2G contract with Israel for Elbit Systems' EXTRA precision rockets to arm the EuroPULS launcher.",
+      "Lockheed Martin successfully flight-tested a ramjet-powered PrSM variant, extending the U.S. Army's maritime strike range to 539 nautical miles.",
+      "The German Bundeswehr confirmed the 'Leopard 3' (2AX) will enter service in 2030 as an interim platform featuring a 130mm main gun."
+     ],
+     "he": [
+      "משרד הביטחון הצ׳כי חתם על חוזה מול חברת Diehl Defence לרכישת טילי אוויר-אוויר לטווח קצר מסוג IRIS-T עבור צי מטוסי הקרב JAS-39 גריפן.",
+      "ברזיל חתמה על תיקון חוזה מול חברת סאאב (Saab) להרחבת צי מטוסי הקרב הרב-משימתיים מסוג גריפן E/F מעבר להזמנה המקורית של 36 מטוסים.",
+      "גרמניה חתמה על חוזה G2G היסטורי בשווי 4.9 מיליארד דולר עם ישראל לאספקת רקטות EXTRA מדויקות מתוצרת אלביט מערכות עבור משגר ה-EuroPULS.",
+      "לוקהיד מרטין ביצעה ניסוי טיסה מוצלח בגרסת מנוע מגח-סילון (Ramjet) של טיל ה-PrSM, המרחיב את טווח התקיפה הימית של צבא ארה״ב ל-539 מייל ימי.",
+      "הבונדסוור הגרמני אישר כי טנק ה-Leopard 3 (דגם 2AX) ייכנס לשירות בשנת 2030 כפלטפורמת ביניים שתצויד בתותח 130 מ״מ."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CZ",
+     "countryHe": "צ׳כיה",
+     "type": "Air Defense & Air-to-Air Munitions",
+     "typeHe": "הגנה אווירית וחימוש אוויר-אוויר",
+     "h": {
+      "en": "Czech Republic Procures Diehl Defence IRIS-T Missiles for JAS-39 Gripen Fleet",
+      "he": "צ׳כיה רוכשת טילי אוויר-אוויר מסוג IRIS-T מתוצרת Diehl Defence עבור צי מטוסי הגריפן"
+     },
+     "s": {
+      "en": "The Czech Ministry of Defence signed an agreement in Prague with Diehl Defence to procure IRIS-T short-range air-to-air missiles for the Czech Air Force's JAS-39 Gripen fighters. The acquisition aligns Czech air armament with 14 partner nations operating the infrared-guided missile system.",
+      "he": "משרד הביטחון הצ׳כי חתם בפראג על הסכם מול חברת Diehl Defence לרכישת טילי אוויר-אוויר לטווח קצר מסוג IRIS-T עבור מטוסי ה-JAS-39 גריפן של חיל האוויר הצ׳כי. הרכישה מביאה את חימוש האוויר הצ׳כי ליישור קו עם 14 מדינות שותפות המפעילות את מערכת הטילים מונחית האינפרא-אדום."
+     },
+     "what": {
+      "en": "The procurement agreement was signed in the presence of Czech Minister of Defence Jaromír Zůna and Air Force Commander Major General Petr Tománek, alongside Diehl Defence executives. The IRIS-T (InfraRed Imaging System Tail/Thrust Vector-Controlled) short-range air-to-air missile provides high-off-boresight interception capabilities against modern aerial targets and air-to-air threats. Integrating IRIS-T into the Czech JAS-39 Gripen fleet ensures interoperability with NATO allies already using the munition.",
+      "he": "הסכם הרכישה נחתם בנוכחות שר הביטחון הצ׳כי ירומיר זובנה ומפקד חיל האוויר, אלוף-משנה פטר טומאנק, לצד נציגי הנהלת Diehl Defence. טיל האוויר-אוויר לטווח קצר IRIS-T, המבוסס על הנחיית אינפרא-אדום וניהוג וקטורי, מעניק יכולות יירוט בזוויות חריפות (High Off-Boresight) כנגד מטרות אוויריות מתקדמות. שילוב ה-IRIS-T בצי מטוסי ה-JAS-39 גריפן הצ׳כי מבטיח תאימות מבצעית מלאה עם בעלות ברית ב-NATO המפעילות כבר את החימוש."
+     },
+     "figs": {
+      "en": "Contracting entities: Czech Ministry of Defence (buyer) & Diehl Defence (seller). System: IRIS-T air-to-air guided missiles. Platform integration: JAS-39 Gripen fighters. Value/Quantities: Not disclosed.",
+      "he": "צדדים לחוזה: משרד הביטחון הצ׳כי (רוכש) ו-Diehl Defence (ספק). מערכת: טילי אוויר-אוויר מונחים IRIS-T. פלטפורמה מיועדת: מטוסי קרב JAS-39 גריפן. שווי וכמויות: לא פורסמו.",
+      "val": "Not disclosed",
+      "buyer": "Czech Ministry of Defence",
+      "seller": "Diehl Defence",
+      "item": "IRIS-T Air-to-Air Guided Missiles"
+     },
+     "why": {
+      "en": "Enhances the NATO eastern flank's air combat readiness and solidifies European standardisation around the IRIS-T missile family for short-range aerial engagements.",
+      "he": "המהלך מחזק את מוכנות הקרב האווירית באגף המזרחי של NATO ומעמיק את הסטנדרטיזציה האירופית סביב משפחת טילי ה-IRIS-T לקרבות אוויר לטווח קצר."
+     },
+     "israel": {
+      "en": "Relevant to Israeli defense exporters (e.g. Rafael's Python-5/I-Derby ER) competing in European air-to-air missile integration markets and NATO air defense supply chains.",
+      "he": "הנושא רלוונטי ליצואניות הביטחון הישראליות (כגון רפאל עם סדרת פיתון-5 ודרבי) המתחרות בשוקי שילוב חימוש האוויר באירופה ובשרשראות האספקה של NATO."
+     },
+     "src": [
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/czech-republic-buys-new-missiles-for-its-gripen-fighters"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://ukdj.ams3.digitaloceanspaces.com/2026/12/Czech-Republic-buys-new-missiles-for-its-Gripen-fighters.jpg",
+     "photo_outlet": "UK Defence Journal",
+     "geo": {
+      "lat": 31.971,
+      "lng": 34.8779,
+      "label_en": "Global Defense Theater",
+      "label_he": "זירת הגנה עולמית"
+     },
+     "systems": [
+      {
+       "id": "iris-t-slm",
+       "name_en": "IRIS-T SLM / SLX Air Defense System",
+       "name_he": "מערכת הגנה אווירית IRIS-T SLM / SLX",
+       "manufacturer": "Diehl Defence",
+       "country": "Germany",
+       "category_en": "Medium-Range Surface-to-Air Missile System",
+       "category_he": "מערכת הגנה אווירית לטווח בינוני",
+       "specs_en": "TRML-4D AESA radar (250 km detection) + thrust-vectoring imaging-IR homing interceptor; SLM range 40 km / altitude 20 km (SLX up to 80 km).",
+       "specs_he": "מכ״ם Hensoldt TRML-4D AESA ומיירט מונחה הדמאה תרמית (IIR) בעל ניהוג וקטורי; טווח SLM עד 40 ק״מ וגובה 20 ק״מ (SLX עד 80 ק״מ)."
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "CN",
+     "countryHe": "סין",
+     "type": "Nuclear Weapons",
+     "typeHe": "נשק גרעיני",
+     "h": {
+      "en": "Pentagon Reports Slowdown in Chinese Nuclear Warhead Production",
+      "he": "הפנטגון מדווח על האטה בקצב ייצור הראשים הקרביים הגרעיניים של סין"
+     },
+     "s": {
+      "en": "The Pentagon's latest China Military Power report indicates that while China has tripled its nuclear stockpile since 2020, the production rate slowed in 2024 and 2025. The current stockpile is estimated to be in the 600s, raising doubts about previous projections of 1,000 warheads by 2030.",
+      "he": "דו״ח עוצמת הצבא של סין מטעם הפנטגון מציין כי בעוד שסין שילשה את המלאי הגרעיני שלה מאז 2020, קצב הייצור הואט בשנים 2024 ו-2025. המלאי הנוכחי מוערך בכ-600 ראשים קרביים, מה שמעלה ספקות לגבי תחזיות קודמות ל-1,000 ראשים עד 2030."
+     },
+     "what": {
+      "en": "The slowdown is attributed to potential factors including shifting priorities, resource limitations, or internal corruption. Despite the production lull, China continues to modernize its triad, improve survivability, and work toward domestic weapons-grade plutonium production. The report also highlights suspected secret nuclear testing despite a stated moratorium.",
+      "he": "ההאטה מיוחסת לגורמים אפשריים הכוללים שינוי בסדרי עדיפויות, מגבלות משאבים או שחיתות פנימית. למרות ההפוגה בייצור, סין ממשיכה במודרניזציה של השילוש הגרעיני, שיפור השרידות ועבודה לקראת ייצור מקומי של פלוטוניום לדרגת נשק. הדו״ח מדגיש גם חשד לניסויים גרעיניים סודיים למרות הצהרה על הקפאתם."
+     },
+     "figs": {
+      "en": "Stockpile in the 600s as of 2025; tripled since 2020; previous 2030 goal of 1,000 warheads.",
+      "he": "מלאי בטווח ה-600 נכון ל-2025; שולש מאז 2020; יעד קודם ל-2030 של 1,000 ראשים קרביים.",
+      "val": "None disclosed",
+      "buyer": "PLA Rocket Force",
+      "seller": "Chinese State Defense Industry",
+      "item": "Nuclear Warheads"
+     },
+     "why": {
+      "en": "A slowdown in production could signal a strategic recalibration by Beijing or internal systemic issues, impacting U.S. nuclear posture and deterrence calculations in the Indo-Pacific.",
+      "he": "האטה בייצור עשויה לאותת על כיול אסטרטגי מחדש מצד בייג׳ינג או על בעיות מערכתיות פנימיות, דבר המשפיע על תפיסת הגרעין האמריקאית ועל חישובי ההרתעה באזור האינדו-פסיפי."
+     },
+     "israel": {
+      "en": "Indirect relevance regarding global nuclear proliferation trends and the shifting balance of power between major superpowers.",
+      "he": "רלוונטיות עקיפה למגמות תפוצה גרעינית עולמית ולשינויים במאזן הכוחות בין המעצמות."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/news-features/chinas-nuclear-warhead-production-has-slowed-and-the-pentagon-isnt-sure-why"
+      },
+      {
+       "t": "Aviation_Intel",
+       "u": "https://x.com/Aviation_Intel/status/2138787016267714656"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.twz.com/wp-content/uploads/2026/12/chinese-nuclear-stockpile-new-pentagon-assessment.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "geo": {
+      "lat": 39.7424,
+      "lng": 116.5587,
+      "label_en": "China (PLA / Beijing)",
+      "label_he": "סין (צבא השחרור העממי / בייג'ינג)"
+     },
+     "systems": [
+      {
+       "id": "sys-2027-01-01-0600__c1",
+       "name_en": "Nuclear Warheads",
+       "name_he": "Nuclear Warheads (נשק גרעיני)",
+       "manufacturer": "Chinese State Defense Industry",
+       "country": "CN",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Stockpile in the 600s as of 2025; tripled since 2020; previous 2030 goal of 1,000 warheads.",
+       "specs_he": "מלאי בטווח ה-600 נכון ל-2025; שולש מאז 2020; יעד קודם ל-2030 של 1,000 ראשים קרביים."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2027-01-01-0600",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "A1": {
+     "url": "https://ukdj.ams3.digitaloceanspaces.com/2026/12/Czech-Republic-buys-new-missiles-for-its-Gripen-fighters.jpg",
+     "outlet": "UK Defence Journal",
+     "caption_en": "Czech Republic buys new missiles for its Gripen fighters",
+     "caption_he": "צ׳כיה רוכשת טילי אוויר-אוויר מסוג IRIS-T מתוצרת Diehl Defence עבור צי מטוסי הגריפן",
+     "credit_en": "Photo via UK Defence Journal",
+     "credit_he": "תמונה דרך UK Defence Journal",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Czech and German officials signing a defense procurement agreement",
+     "context_reason": "The image depicts the official signing ceremony between Czech and German representatives, which is directly relevant to the procurement agreement mentioned in the story.",
+     "dimensions": "1600x898",
+     "local_src": "img/2027-01-01-0600/A1.jpg"
+    },
+    "C1": {
+     "url": "https://www.twz.com/wp-content/uploads/2026/12/chinese-nuclear-stockpile-new-pentagon-assessment.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "China’s Nuclear Warhead Production Has Slowed And The Pentagon Isn’t Sure Why",
+     "caption_he": "הפנטגון מדווח על האטה בקצב ייצור הראשים הקרביים הגרעיניים של סין",
+     "credit_en": "Photo via The War Zone",
+     "credit_he": "תמונה דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Chinese DF-17 or similar road-mobile ballistic missile launchers",
+     "context_reason": "The image depicts Chinese military missile launch vehicles, which are directly relevant to a story about China's nuclear stockpile and warhead production.",
+     "dimensions": "1600x900",
+     "local_src": "img/2027-01-01-0600/C1.jpg"
+    },
+    "C2": {
+     "url": "https://www.armadainternational.com/wp-content/uploads/2026/12/Euro_PULS_ft-KNDS.webp",
+     "outlet": "Armada International",
+     "caption_en": "Germany Orders Israeli EXTRA Rockets for EuroPULS",
+     "caption_he": "גרמניה חתמה על חוזה בשווי 4.9 מיליארד דולר לרכישת רקטות EXTRA מישראל עבור מערכת ה-EuroPULS.",
+     "credit_en": "Photo via Armada International",
+     "credit_he": "תמונה דרך Armada International",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "EuroPULS multi-purpose rocket launcher system",
+     "context_reason": "The image depicts the EuroPULS rocket launcher system, which is the specific military hardware mentioned in the headline and story summary.",
+     "dimensions": "1110x564",
+     "local_src": "img/2027-01-01-0600/C2.jpg"
+    },
+    "C3": {
+     "url": "https://meta-defense.fr/wp-content/uploads/2024/06/Leopard-2A-RC30-gros-plan.png",
+     "outlet": "Meta-Defense EN",
+     "caption_en": "The \"Leopard 3\" emerges as Germany's true interim tank for 2030",
+     "caption_he": "גרמניה מאשרת: טנק ה-Leopard 3 (דגם 2AX) ייכנס לשירות ב-2030.",
+     "credit_en": "Photo via Meta-Defense EN",
+     "credit_he": "תמונה דרך Meta-Defense EN",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "KNDS Leopard 2A-RC30 main battle tank prototype",
+     "context_reason": "The image depicts a KNDS tank prototype, which is highly relevant to the discussion of future German main battle tank developments like the Leopard 3/2AX.",
+     "dimensions": "835x472",
+     "local_src": "img/2027-01-01-0600/C3.jpg"
+    }
+   }
+  },
   "2026-12-31-2200": {
    "date": "2026-12-31",
    "slot": "2200",
@@ -43555,6 +43805,10 @@
       {
        "t": "Joint-Forces",
        "u": "https://www.joint-forces.com/defence-equipment-news/96377-bundeswehr-orders-additional-leopard-2-a8-tanks"
+      },
+      {
+       "t": "Meta-Defense EN",
+       "u": "https://meta-defense.fr/en/2026/12/31/leopard-3-germany-interim-tank-2030"
       }
      ],
      "note": {
@@ -43563,11 +43817,12 @@
      },
      "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/05/Kampfpanzer-Leopard-2-A8_Bild_Bundesewehr_Jana-Neumann.jpg",
      "photo_outlet": "Hartpunkt",
-     "merged_count": 4,
+     "merged_count": 5,
      "merged_from": [
       "2026-12-23-0600",
       "2026-12-29-1000",
-      "2026-12-23-1400"
+      "2026-12-23-1400",
+      "2027-01-01-0600"
      ],
      "_all_countries": [
       "de"
@@ -43601,6 +43856,14 @@
        },
        "t": "ESUT",
        "edition": "2026-12-23-1400"
+      },
+      {
+       "h": {
+        "en": "Germany Confirms Leopard 3 (2AX) Interim Tank for 2030 Service",
+        "he": "גרמניה מאשרת: טנק ה-Leopard 3 (דגם 2AX) ייכנס לשירות ב-2030."
+       },
+       "t": "Meta-Defense EN",
+       "edition": "2027-01-01-0600"
       }
      ],
      "geo": {
@@ -53607,6 +53870,10 @@
       {
        "t": "AeroTime",
        "u": "https://www.aerotime.aero/articles/brazil-orders-16-more-saab-gripen-e-fighters"
+      },
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/brazil-orders-more-gripen-fighters-to-expand-fleet"
       }
      ],
      "geo": {
@@ -53637,10 +53904,11 @@
       "en": "CONFIRMED — Verified via cited open source(s).",
       "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
      },
-     "merged_count": 3,
+     "merged_count": 4,
      "merged_from": [
       "2026-12-18-2200",
-      "2026-12-21-2200"
+      "2026-12-21-2200",
+      "2027-01-01-0600"
      ],
      "_all_countries": [
       "br"
@@ -53658,6 +53926,14 @@
        },
        "t": "Saab Newsroom",
        "edition": "2026-12-21-2200"
+      },
+      {
+       "h": {
+        "en": "Brazil Expands Gripen E/F Fighter Procurement via Saab Contract Amendment",
+        "he": "ברזיל מרחיבה את רכישת מטוסי הקרב גריפן E/F באמצעות תיקון חוזה מול סאאב"
+       },
+       "t": "UK Defence Journal",
+       "edition": "2027-01-01-0600"
       }
      ]
     },
@@ -54089,6 +54365,10 @@
       {
        "t": "EDR Magazine",
        "u": "https://www.edrmagazine.eu/elbit-systems-awarded-contracts-totaling-approximately-5-billion-to-supply-surface-to-surface-missiles-to-the-german-armed-forces-and-establish-a-missile-production-line-in-germany"
+      },
+      {
+       "t": "Armada International",
+       "u": "https://www.armadainternational.com/2027/01/germany-orders-israeli-extra-rockets-for-europuls-foc"
       }
      ],
      "geo": {
@@ -54136,7 +54416,30 @@
        "en": "Elbit Systems received formal contract awards totaling approximately USD 4.9B for German surface-to-surface missiles and a local production line in Germany.",
        "he": "אלביט מערכות זכתה בחוזים רשמיים בהיקף של כ-4.9 מיליארד דולר לאספקת טילי קרקע-קרקע לבונדסווהר ולהקמת קו ייצור מקומי בגרמניה."
       }
-     }
+     },
+     "merged_count": 2,
+     "merged_from": [
+      "2027-01-01-0600"
+     ],
+     "_all_countries": [
+      "de",
+      "il"
+     ],
+     "_merged_facts": [
+      "Elbit Systems has secured its largest-ever deal to supply precision surface-to-surface missiles to the German Armed Forces and establish a domestic production facility.",
+      "The German government finalized a $4.9 billion deal for Elbit Systems' EXTRA precision-guided rockets to equip the EuroPULS multi-purpose launcher. The agreement includes a government-to-government (G2G) component for initial supply and a framework for domestic German production.",
+      "The contract provides the EXTRA (Extended Range Artillery) supersonic rocket, which features a 150 km range and a 10-meter CEP accuracy. The rockets utilize a 120kg unitary warhead with controlled fragmentation and penetration capabilities. The EuroPULS system"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Germany Signs $4.9B Contract for Israeli EXTRA Rockets for EuroPULS System",
+        "he": "גרמניה חתמה על חוזה בשווי 4.9 מיליארד דולר לרכישת רקטות EXTRA מישראל עבור מערכת ה-EuroPULS."
+       },
+       "t": "Armada International",
+       "edition": "2027-01-01-0600"
+      }
+     ]
     },
     {
      "id": "A1",
