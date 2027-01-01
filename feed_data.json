@@ -22722,6 +22722,10 @@
        "u": "https://defence-industry.eu/israel-says-upgraded-iron-dome-system-proved-itself-against-rockets-cruise-missiles-and-drones-in-new-test"
       },
       {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2027/01/01/israel-puts-upgraded-iron-dome-through-drone-cruise-missile-test"
+      },
+      {
        "t": "Israel MOD LinkedIn",
        "u": "https://lnkd.in/p/dXKktEvj"
       },
@@ -22736,6 +22740,28 @@
      },
      "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Israel-says-upgraded-Iron-Dome-system-proved-itself-against-rockets-cruise-missiles-and-drones-in-new-test-03.jpeg",
      "photo_outlet": "Defence Industry Europe",
+     "merged_count": 2,
+     "merged_from": [
+      "2027-01-01-1400"
+     ],
+     "_all_countries": [
+      "il"
+     ],
+     "_merged_facts": [
+      "The Israel Missile Defense Organization (IMDO) and Rafael completed a successful test series of the Iron Dome, validating new technologies and software updates drawn from recent combat data.",
+      "The IMDO and Rafael have successfully validated new Iron Dome software and technology enhancements derived from recent combat data. The test series simulated complex scenarios involving drones, cruise missiles, and rockets.",
+      "The test, led by the Israel Missile Defense Organization (IMDO), focused on evaluating new capabilities for the short-range air defense system to counter existing and future threats. The upgrades integrate operational lessons learned during recent conflicts to"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Israel Tests Upgraded Iron Dome Against Advanced Drone and Cruise Missile Threats",
+        "he": "ישראל ביצעה ניסויים בגרסה משודרגת של מערכת כיפת ברזל נגד איומי כטב״מים וטילי שיוט"
+       },
+       "t": "The Defense Post",
+       "edition": "2027-01-01-1400"
+      }
+     ],
      "geo": {
       "lat": 32.0424,
       "lng": 34.6516,
@@ -35160,6 +35186,10 @@
       {
        "t": "Militarnyi",
        "u": "https://militarnyi.com/en/news/canada-will-purchase-840-fpv-drones-for-military-testing"
+      },
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/canada-awards-frederictons-avss-contracts-for-840-fpv-drones-and-air-launched-flying-beehive-system"
       }
      ],
      "note": {
@@ -35168,6 +35198,28 @@
      },
      "photo_url": "https://ukdj.ams3.digitaloceanspaces.com/2025/11/ukrainedrone555.jpg",
      "photo_outlet": "UK Defence Journal",
+     "merged_count": 2,
+     "merged_from": [
+      "2027-01-01-1400"
+     ],
+     "_all_countries": [
+      "ca"
+     ],
+     "_merged_facts": [
+      "The Canadian Department of National Defence awarded Fredericton-based Aerial Vehicle Safety Solutions (AVSS) a CAD 7.6 million (~USD 5.4 million) contract to acquire 840 domestically produced FPV drones. The procurement evaluates tactical swarming and the 'Flying Beehive' mothership carrier capable of airborne deployment of autonomous micro-UAS.",
+      "The Canadian government awarded C$7.6 million to Aerial Vehicle Safety Solutions (AVSS) for 840 FPV drones and the air-launched 'Flying Beehive' system. This represents the largest drone acquisition for testing by the Canadian Armed Forces to date.",
+      "The 'Flying Beehive' is an air-launched platform designed to carry and deploy multiple smaller FPV drones in flight. The system is intended for surveillance, reconnaissance, and tactical missions in austere environments, supporting Canada's sovereign capabilit"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Canada Awards AVSS Contracts for 840 FPV Drones and Flying Beehive System",
+        "he": "קנדה העניקה חוזים לחברת AVSS לאספקת 840 רחפני FPV ומערכת 'כוורת מעופפת'"
+       },
+       "t": "Defence Industry Europe",
+       "edition": "2027-01-01-1400"
+      }
+     ],
      "geo": {
       "lat": 32.1308,
       "lng": 34.7766,
@@ -43934,6 +43986,10 @@
       {
        "t": "Meta-Defense EN",
        "u": "https://meta-defense.fr/en/2026/12/31/leopard-3-germany-interim-tank-2030"
+      },
+      {
+       "t": "ESUT",
+       "u": "https://esut.de/2027/01/meldungen/77995/neue-waffen-bundeswehr-2027"
       }
      ],
      "note": {
@@ -43942,12 +43998,13 @@
      },
      "photo_url": "https://www.hartpunkt.de/wp-content/uploads/2026/05/Kampfpanzer-Leopard-2-A8_Bild_Bundesewehr_Jana-Neumann.jpg",
      "photo_outlet": "Hartpunkt",
-     "merged_count": 5,
+     "merged_count": 6,
      "merged_from": [
       "2026-12-23-0600",
       "2026-12-29-1000",
       "2026-12-23-1400",
-      "2027-01-01-0600"
+      "2027-01-01-0600",
+      "2027-01-01-1400"
      ],
      "_all_countries": [
       "de"
@@ -289520,7 +289577,11 @@
      },
      "figs": {
       "en": "Dimensions: Length ~18 m, beam 4 m • Displacement / Payload: Over 5 tonnes payload capacity (66% increase over legacy CB90) • Speed & Propulsion: Twin 1,100 hp engines driving waterjets; top speed >40 knots • Autonomy system: Saab Autonomous Ocean Core enabling crewed (up to 10 troops) or fully uncrewed remote/autonomous sorties • Mission variants: (1) ISR with Giraffe 1X radar & Trackfire RWS; (2) Surface Strike with 2x MBDA Marte ER missiles (>100 km); (3) SHORAD with Rheinmetall SeaSnake 30mm airburst gun • Launch customer: Swedish Armed Forces (FMV order for 36 vessels under Amfbat 2030)",
-      "he": "ממדים: אורך כ-18 מטרים, רוחב 4 מטרים • מטען ייעודי: מעל 5 טונות קיבולת מטען (גידול של 66% לעומת ה-CB90 המקורי) • הנעה וביצועים: צמד מנועי 1,100 כ\"ס והנעת סילון מים (Waterjet), מהירות מרבית מעל 40 קשר • מערכת אוטונומיה: Saab Autonomous Ocean Core המאפשרת הפעלה מאוישת (עד 10 לוחמים) או אוטונומית לחלוטין • תצורות משימה: (1) מודיעין עם מכ\"ם Giraffe 1X ועמדת נשק Trackfire; (2) תקיפת שטח עם שני טילי Marte ER (טווח >100 ק\"מ); (3) נ\"מ SHORAD עם תותח 30 מ\"מ SeaSnake מתוצרת ריינמטאל • לקוחת השקה: שוודיה (36 כלים בהזמנת FMV עבור כוחות הנחיתה Amfbat 2030)"
+      "he": "ממדים: אורך כ-18 מטרים, רוחב 4 מטרים • מטען ייעודי: מעל 5 טונות קיבולת מטען (גידול של 66% לעומת ה-CB90 המקורי) • הנעה וביצועים: צמד מנועי 1,100 כ\"ס והנעת סילון מים (Waterjet), מהירות מרבית מעל 40 קשר • מערכת אוטונומיה: Saab Autonomous Ocean Core המאפשרת הפעלה מאוישת (עד 10 לוחמים) או אוטונומית לחלוטין • תצורות משימה: (1) מודיעין עם מכ\"ם Giraffe 1X ועמדת נשק Trackfire; (2) תקיפת שטח עם שני טילי Marte ER (טווח >100 ק\"מ); (3) נ\"מ SHORAD עם תותח 30 מ\"מ SeaSnake מתוצרת ריינמטאל • לקוחת השקה: שוודיה (36 כלים בהזמנת FMV עבור כוחות הנחיתה Amfbat 2030)",
+      "val": "None disclosed",
+      "seller": "Saab (Docksta)",
+      "buyer": "Swedish Defence Materiel Administration (FMV)",
+      "item": "CB90 HM Combat Boat"
      },
      "why": {
       "en": "The naval war in the Black Sea and attacks in the Red Sea demonstrated that large conventional surface combatants are highly vulnerable in confined littoral waters. The CB90 CX operationalizes 'distributed maritime lethality,' placing long-range radar, anti-ship missiles, and C-UAS guns onto small, low-observable, expendable or optionally crewed craft that can disperse across archipelagos and littoral choke points.",
@@ -289538,6 +289599,10 @@
       {
        "t": "Janes Defence",
        "u": "https://www.janes.com/defence-news/news-detail/euronaval-2026-saab-debuts-cb90-cx"
+      },
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/sweden-receives-first-of-new-generation-combat-boats"
       }
      ],
      "s": {
@@ -289583,6 +289648,28 @@
        "category_he": "מערכת לוחמה ימית",
        "specs_en": "Dimensions: Length ~18 m, beam 4 m • Displacement / Payload: Over 5 tonnes payload capacity (66% increase over legacy CB90) • Speed & Propulsion: Twin 1,100 hp engines driving waterjets; top speed >40 knots • Autonomy system: Saab Autonomous Ocean Core enabling crewed (up to 10 troops) or fully uncrewed remote/autonomous sorties • Mission variants: (1) ISR with Giraffe 1X radar & Trackfire RWS; (2) Surface Strike with 2x MBDA Marte ER missiles (>100 km); (3) SHORAD with Rheinmetall SeaSnake 30mm airburst gun • Launch customer: Swedish Armed Forces (FMV order for 36 vessels under Amfbat 2030)",
        "specs_he": "ממדים: אורך כ-18 מטרים, רוחב 4 מטרים • מטען ייעודי: מעל 5 טונות קיבולת מטען (גידול של 66% לעומת ה-CB90 המקורי) • הנעה וביצועים: צמד מנועי 1,100 כ\"ס והנעת סילון מים (Waterjet), מהירות מרבית מעל 40 קשר • מערכת אוטונומיה: Saab Autonomous Ocean Core המאפשרת הפעלה מאוישת (עד 10 לוחמים) או אוטונומית לחלוטין • תצורות משימה: (1) מודיעין עם מכ\"ם Giraffe 1X ועמדת נשק Trackfire; (2) תקיפת שטח עם שני טילי Marte ER (טווח >100 ק\"מ); (3) נ\"מ SHORAD עם תותח 30 מ\"מ SeaSnake מתוצרת ריינמטאל • לקוחת השקה: שוודיה (36 כלים בהזמנת FMV עבור כוחות הנחיתה Amfbat 2030)"
+      }
+     ],
+     "merged_count": 2,
+     "merged_from": [
+      "2027-01-01-1400"
+     ],
+     "_all_countries": [
+      "se"
+     ],
+     "_merged_facts": [
+      "Saab debuts CB90 CX optionally crewed fast assault boat at Euronaval with 36 ordered for Sweden",
+      "The Swedish Armed Forces took delivery of the first CB90 HM (Saab CB90 CX) on December 11, featuring a new systems infrastructure for crewed or uncrewed missions.",
+      "The CB90 HM (designated CB90 CX by Saab) was handed over to the Stockholm Marine Regiment in a baseline configuration. The vessel is larger than its predecessors, offering greater payload capacity and a modular architecture designed for demanding sea condition"
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "Sweden Receives First Next-Generation CB90 HM Combat Boat",
+        "he": "שוודיה קיבלה את ספינת הקרב הראשונה מהדור הבא מדגם CB90 HM"
+       },
+       "t": "UK Defence Journal",
+       "edition": "2027-01-01-1400"
       }
      ]
     },
