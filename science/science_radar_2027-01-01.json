@@ -1,0 +1,384 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T09:12:03Z",
+  "model": "gemini-3-flash-preview",
+  "stats": {
+    "sources_ok": 69,
+    "sources_total": 74,
+    "raw_leads": 261,
+    "skipped_already_covered": 52,
+    "selected_leads": 129,
+    "items_published": 9,
+    "photos_verified": 6,
+    "urls_dropped": 6,
+    "share_previews": 9
+  },
+  "summary": {
+    "he": "הסקירה היום מדגישה פריצות דרך בסנכרון אופטי למערכי מופע ומנתחי תדר THz משולבים, המשפרים משמעותית את דיוק המכ״ם ויכולות הל״א. התקדמות במטא-משטחים אקוסטיים ושחזור דמות אנושית במכ״ם mmWave מציבים חזיתות חדשות בחמקנות ואיסוף מודיעין אורבני. הסקירה היום מתמקדת בפריצות דרך במידול זרימה היפר-קולית מיוננת, אלגוריתמים ליירוט אוטונומי של מטרות מתמרנות וניהול תרמי של מוליכים למחצה מתקדמים למערכות מכ״ם.",
+    "en": "Today's review highlights breakthroughs in optical timing for phased arrays and integrated THz analyzers, significantly enhancing radar precision and electronic warfare capabilities. Advances in acoustic metasurfaces and mmWave human mesh recovery offer new frontiers in stealth and urban ISR. Today's review highlights breakthroughs in ionized hypersonic flow modeling, autonomous interception algorithms for maneuvering targets, and advanced semiconductor thermal management for next-gen radar systems."
+  },
+  "pillars": {
+    "photonics_laser": {
+      "emoji": "⚡",
+      "he": "לייזר ופוטוניקה",
+      "en": "Lasers & Photonics"
+    },
+    "quantum_pnt": {
+      "emoji": "🧭",
+      "he": "ניווט ללא GPS, קוונטום ו-IMU",
+      "en": "GPS-Denied PNT, Quantum & IMU"
+    },
+    "materials_hypersonic": {
+      "emoji": "🔥",
+      "he": "מבנים תעופתיים וחומרים",
+      "en": "Aerospace Structures & Materials"
+    },
+    "semiconductors_radar": {
+      "emoji": "📡",
+      "he": "שבבים ומכ״ם",
+      "en": "Semiconductors & Radar"
+    },
+    "neuromorphic_autonomy": {
+      "emoji": "🤖",
+      "he": "AI ואוטונומיה",
+      "en": "Neuromorphic AI & Autonomy"
+    },
+    "power_propulsion": {
+      "emoji": "🚀",
+      "he": "הנעה מתקדמת ואנרגיה",
+      "en": "Advanced Propulsion & Power"
+    },
+    "subsea_maritime": {
+      "emoji": "🌊",
+      "he": "תת-ימי, סונאר וים",
+      "en": "Subsea Acoustics & Maritime"
+    },
+    "energetics_mfg": {
+      "emoji": "💥",
+      "he": "אנרגטיקה וייצור 3D זול",
+      "en": "Energetics & Low-Cost 3D Mfg"
+    },
+    "hpm_stealth": {
+      "emoji": "🛡️",
+      "he": "HPM, מטא-חומרים וחמקנות",
+      "en": "HPM, Metamaterials & Stealth"
+    },
+    "seekers_targeting": {
+      "emoji": "🎯",
+      "he": "ראשי ביות (Seekers)",
+      "en": "RF/IIR/Dual-Mode Seekers"
+    },
+    "aero_concepts_flow": {
+      "emoji": "✈️",
+      "he": "אווירודינמיקה וקונספטים אווירונאוטיים",
+      "en": "Aerodynamics & Aero Concepts"
+    },
+    "trajectory_guidance": {
+      "emoji": "📐",
+      "he": "תכנון מסלולים והנחיה",
+      "en": "Optimal Trajectory & Guidance"
+    }
+  },
+  "items": [
+    {
+      "id": "S1",
+      "pillar": "seekers_targeting",
+      "domains": [
+        "aerial",
+        "strike"
+      ],
+      "trl": "TRL 4-5",
+      "horizon": {
+        "he": "2–4 שנים",
+        "en": "2-4 yrs"
+      },
+      "source": "arXiv Seekers & EO/IR/RF Targeting",
+      "url": "https://arxiv.org/abs/2612.32579v1",
+      "h": {
+        "he": "שחזור דמות אנושית במכ״ם mmWave באמצעות זיכרון ראייתי-חלקי",
+        "en": "mmWave Radar Human Mesh Recovery via Part-Evidence Memory"
+      },
+      "discovery": {
+        "he": "מודל למידה עמוקה המשתמש בזיכרון דועך עבור חלקי גוף שונים כדי לשחזר תנועה אנושית מלאה מנתוני מכ״ם mmWave דלילים.",
+        "en": "Deep learning model using fading-memory filters for body-part tokens to recover full human mesh from sparse mmWave radar returns."
+      },
+      "defense_app": {
+        "he": "מעקב אחר כוחות ומטרות בחושך מוחלט או דרך קירות ללא צורך במצלמות אופטיות.",
+        "en": "Tracking personnel and targets in total darkness or through-wall scenarios without requiring optical cameras."
+      },
+      "israel": {
+        "he": "טכנולוגיה קריטית ללוחמה בשטח בנוי (לש״ב) ואיסוף מודיעין טקטי ליחידות מיוחדות.",
+        "en": "Critical technology for urban warfare and tactical intelligence gathering for special forces."
+      },
+      "photo_local": "img/2027-01-01-science/S1.jpg",
+      "photo_url": "https://arxiv.org/html/2612.32579v1/fig_qual.png",
+      "photo_credit_en": "Figure / Photo: arXiv Seekers & EO/IR/RF Targeting",
+      "photo_credit_he": "איור / תמונה: arXiv Seekers & EO/IR/RF Targeting"
+    },
+    {
+      "id": "S2",
+      "pillar": "hpm_stealth",
+      "domains": [
+        "air",
+        "aerial"
+      ],
+      "trl": "TRL 2-3",
+      "horizon": {
+        "he": "6–8 שנים",
+        "en": "6-8 yrs"
+      },
+      "source": "arXiv Applied Physics (Metamaterials/THz/HPM)",
+      "url": "https://arxiv.org/abs/2612.47969v1",
+      "h": {
+        "he": "אי-ליניאריות אופטית אנאיזוטרופית במטא-משטחים דיאלקטריים",
+        "en": "Ultrafast Anisotropic Optical Nonlinearity in Dielectric Metasurfaces"
+      },
+      "discovery": {
+        "he": "השגת אי-ליניאריות אופטית מהירה מאוד ואנאיזוטרופית באמצעות צימוד חזק במטא-משטחים, המאפשרת שליטה בקיטוב האור.",
+        "en": "Achieving ultrafast and anisotropic optical nonlinearity via strong coupling in dielectric metasurfaces, enabling high-speed polarization control."
+      },
+      "defense_app": {
+        "he": "פיתוח התקנים פוטוניים מהירים להגנה מפני נשק אנרגיה מכוונת ותקשורת אופטית מאובטחת מבוססת קיטוב.",
+        "en": "Development of high-speed photonic devices for protection against DEW and secure polarization-based optical communications."
+      },
+      "israel": {
+        "he": "תשתית מו״פ למערכות הגנה אופטיות מתקדמות ולוחמה פוטונית.",
+        "en": "R&D infrastructure for advanced optical defense systems and photonic warfare."
+      },
+      "photo_local": ""
+    },
+    {
+      "id": "S3",
+      "pillar": "neuromorphic_autonomy",
+      "domains": [
+        "aerial",
+        "strike"
+      ],
+      "trl": "TRL 3-4",
+      "horizon": {
+        "he": "2–4 שנים",
+        "en": "2-4 yrs"
+      },
+      "source": "arXiv Robotics & Swarms",
+      "url": "https://arxiv.org/abs/2612.50881v1",
+      "h": {
+        "he": "מערכת AutoStriking ליירוט אוטונומי של עצמים מהירים",
+        "en": "AutoStriking System for Autonomous Interception of High-Speed Objects"
+      },
+      "discovery": {
+        "he": "פיתוח מערכת AutoStriking המשתמשת בזמן פגיעה מוכלל (Generalized Impact Time) ליירוט עצמים בתנועה מהירה באמצעות חיישנים על גבי הפלטפורמה בלבד.",
+        "en": "Development of the AutoStriking system using generalized impact time to intercept fast-moving objects using only onboard sensors."
+      },
+      "defense_app": {
+        "he": "קריטי למערכות C-UAS ויירוט קינטי של איומים מתמרנים בטווחים קצרים, תוך הפחתת התלות במכ״ם חיצוני.",
+        "en": "Critical for C-UAS systems and kinetic interception of maneuvering threats at short ranges, reducing reliance on external radar."
+      },
+      "israel": {
+        "he": "יכול לשפר משמעותית את יכולות היירוט של מערכות הגנה אקטיבית ופלטפורמות אוטונומיות.",
+        "en": "Could significantly enhance the interception capabilities of active defense systems and autonomous platforms."
+      },
+      "photo_local": "img/2027-01-01-science/S3.jpg",
+      "photo_url": "https://arxiv.org/html/2612.50881v1/fig1.png",
+      "photo_credit_en": "Figure / Photo: arXiv Robotics & Swarms",
+      "photo_credit_he": "איור / תמונה: arXiv Robotics & Swarms"
+    },
+    {
+      "id": "S4",
+      "pillar": "neuromorphic_autonomy",
+      "domains": [
+        "strike"
+      ],
+      "trl": "TRL 3-4",
+      "horizon": {
+        "he": "3–5 שנים",
+        "en": "3-5 yrs"
+      },
+      "source": "arXiv Robotics & Swarms",
+      "url": "https://arxiv.org/abs/2612.50234v1",
+      "h": {
+        "he": "KalmanAgent: פיצוי על השהיית קצה-לקצה ביירוט דינמי",
+        "en": "KalmanAgent: Compensating for End-to-End Latency in Dynamic Interception"
+      },
+      "discovery": {
+        "he": "מסגרת עבודה המשלבת חיזוי ועדכון בזמן אמת כדי להתגבר על השהיית המערכת מרגע התצפית ועד לביצוע הפעולה הפיזית.",
+        "en": "A framework combining real-time prediction and updates to overcome system latency from the moment of observation to physical execution."
+      },
+      "defense_app": {
+        "he": "פתרון לבעיית הנתונים ה״ישנים״ (Stale Observations) בראשי ביות של טילים ובמערכות תפיסה רובוטיות של מטרות נעות.",
+        "en": "Solves the 'stale observations' problem in missile seekers and robotic capture systems for moving targets."
+      },
+      "israel": {
+        "he": "רלוונטי לשיפור הדיוק של חימושים מונחים וראשי ביות אלקטרו-אופטיים.",
+        "en": "Relevant for improving the precision of guided munitions and electro-optical seekers."
+      },
+      "photo_local": "img/2027-01-01-science/S4.jpg",
+      "photo_url": "https://arxiv.org/html/2612.50234v1/system_overview_real.png",
+      "photo_credit_en": "Figure / Photo: arXiv Robotics & Swarms",
+      "photo_credit_he": "איור / תמונה: arXiv Robotics & Swarms"
+    },
+    {
+      "id": "S5",
+      "pillar": "semiconductors_radar",
+      "domains": [
+        "air"
+      ],
+      "trl": "TRL 2-3",
+      "horizon": {
+        "he": "5–7 שנים",
+        "en": "5-7 yrs"
+      },
+      "source": "arXiv Hypersonic Materials & UWBG",
+      "url": "https://arxiv.org/abs/2612.50763v1",
+      "h": {
+        "he": "מיפוי ספקטרום הולכת חום ב-GaN ו-AlN למערכות הספק גבוה",
+        "en": "Mapping Thermal Conductivity Spectra in GaN and AlN for High-Power Systems"
+      },
+      "discovery": {
+        "he": "מדידה מדויקת של מסלול חופשי ממוצע של פונונים בגבישי גליום ניטריד ואלומיניום ניטריד, החושפת את מנגנוני פיזור החום ברמת המיקרו.",
+        "en": "Precise measurement of phonon mean free path spectra in GaN and AlN crystals, revealing micro-scale heat dissipation mechanisms."
+      },
+      "defense_app": {
+        "he": "חיוני לתכנון דור העתיד של מכ״מים מבוססי GaN ומערכות ל״א הדורשות פינוי חום קיצוני לשיפור טווח וביצועים.",
+        "en": "Essential for designing next-gen GaN-based radars and EW systems requiring extreme heat dissipation to improve range and performance."
+      },
+      "israel": {
+        "he": "תשתית מדעית קריטית לתעשיות המכ״ם והלוחמה האלקטרונית המובילות בישראל.",
+        "en": "Critical scientific infrastructure for Israel's leading radar and electronic warfare industries."
+      },
+      "photo_local": ""
+    },
+    {
+      "id": "S6",
+      "pillar": "trajectory_guidance",
+      "domains": [
+        "aerial"
+      ],
+      "trl": "TRL 4-5",
+      "horizon": {
+        "he": "4–6 שנים",
+        "en": "4-6 yrs"
+      },
+      "source": "arXiv Systems & Control",
+      "url": "https://arxiv.org/abs/2612.43238v1",
+      "h": {
+        "he": "בקרת מסלול היברידית לגישה לעצמים מסתחררים בחלל",
+        "en": "Hybrid Trajectory Control for Approaching Spinning Space Objects"
+      },
+      "discovery": {
+        "he": "אלגוריתם NMPC המשלב תכנון לא מקוון עם עדכונים מקוונים לגישה בטוחה לעצמים לא משתפים המסתחררים בחלל.",
+        "en": "An NMPC algorithm combining offline planning with online updates for safe approach to non-cooperative spinning space objects."
+      },
+      "defense_app": {
+        "he": "מאפשר נטרול או עגינה אוטונומית בלוויינים פגועים או פסולת חלל המהווה איום על נכסים אסטרטגיים.",
+        "en": "Enables autonomous neutralization or docking with damaged satellites or space debris posing a threat to strategic assets."
+      },
+      "israel": {
+        "he": "רלוונטי ליכולות תפעול ותחזוקת לוויינים בחלל הקרוב.",
+        "en": "Relevant for satellite operation and maintenance capabilities in near-Earth space."
+      },
+      "photo_local": "img/2027-01-01-science/S6.jpg",
+      "photo_url": "https://arxiv.org/html/2612.43238v1/fig1_revise.png",
+      "photo_credit_en": "Figure / Photo: arXiv Systems & Control",
+      "photo_credit_he": "איור / תמונה: arXiv Systems & Control"
+    },
+    {
+      "id": "S7",
+      "pillar": "aero_concepts_flow",
+      "domains": [
+        "strike"
+      ],
+      "trl": "TRL 3-4",
+      "horizon": {
+        "he": "5–8 שנים",
+        "en": "5-8 yrs"
+      },
+      "source": "arXiv Fluid Dynamics",
+      "url": "https://arxiv.org/abs/2612.50555v1",
+      "h": {
+        "he": "סימולציית DSMC יעילה לזרימה היפר-קולית מיוננת",
+        "en": "Efficient DSMC Simulation for Weakly Ionized Hypersonic Flow"
+      },
+      "discovery": {
+        "he": "שיטה המשלבת DSMC עם משוואות מאקרוסקופיות להאצת חישובי זרימה היפר-קולית שבה היינון משפיע על התרמודינמיקה.",
+        "en": "A method coupling DSMC with macroscopic equations to accelerate hypersonic flow calculations where ionization affects thermodynamics."
+      },
+      "defense_app": {
+        "he": "מאיץ את התכנון של כלי רכב היפר-קוליים ומגיני חום, שבהם שכבת הפלזמה משפיעה על התקשורת והעומס התרמי.",
+        "en": "Accelerates the design of hypersonic vehicles and heat shields, where the plasma layer impacts communication and thermal loads."
+      },
+      "israel": {
+        "he": "תורם ליכולות המידול הלאומיות בתחום ההגנה מפני טילים היפר-קוליים.",
+        "en": "Contributes to national modeling capabilities in the field of defense against hypersonic missiles."
+      },
+      "photo_local": "img/2027-01-01-science/S7.jpg",
+      "photo_url": "https://arxiv.org/html/2612.50555v1/fig/2Dkn01_v_contour.png",
+      "photo_credit_en": "Figure / Photo: arXiv Fluid Dynamics",
+      "photo_credit_he": "איור / תמונה: arXiv Fluid Dynamics"
+    },
+    {
+      "id": "S8",
+      "pillar": "power_propulsion",
+      "domains": [
+        "air"
+      ],
+      "trl": "TRL 2-3",
+      "horizon": {
+        "he": "7–10 שנים",
+        "en": "7-10 yrs"
+      },
+      "source": "arXiv Plasma Physics",
+      "url": "https://arxiv.org/abs/2612.34495v1",
+      "h": {
+        "he": "אפיון דטרמיניסטי של תנודות במקורות יונים מונעי לייזר",
+        "en": "Deterministic Characterization of Fluctuations in Laser-Driven Ion Sources"
+      },
+      "discovery": {
+        "he": "תיאור דטרמיניסטי ראשון של התנודות בין פולסים במקורות יונים הנוצרים בלייזר בעוצמה גבוהה.",
+        "en": "First deterministic description of shot-to-shot fluctuations in ion sources generated by high-intensity lasers."
+      },
+      "defense_app": {
+        "he": "משפר את האמינות של מאיצי חלקיקים קומפקטיים מבוססי לייזר ליישומי נשק אנרגיה ובדיקות עמידות לקרינה.",
+        "en": "Improves the reliability of compact laser-based particle accelerators for directed energy weapons and radiation hardening tests."
+      },
+      "israel": {
+        "he": "רלוונטי למחקר בסיסי במעבדות לייזרים בעוצמה גבוהה (כגון שורק).",
+        "en": "Relevant to fundamental research in high-power laser laboratories (e.g., Soreq)."
+      },
+      "photo_local": ""
+    },
+    {
+      "id": "S9",
+      "pillar": "materials_hypersonic",
+      "domains": [
+        "strike"
+      ],
+      "trl": "TRL 2-3",
+      "horizon": {
+        "he": "5–7 שנים",
+        "en": "5-7 yrs"
+      },
+      "source": "arXiv Hypersonic Materials & UWBG",
+      "url": "https://arxiv.org/abs/2612.39246v1",
+      "h": {
+        "he": "מודל שבר סטוכסטי לחומרים פריכים עם נזקי שטח",
+        "en": "Stochastic Fracture Model for Brittle Materials with Surface Damage"
+      },
+      "discovery": {
+        "he": "מודל שדה-פאזה סטוכסטי חדש המייצג סטטיסטיקת חומר תלוית-עומק, המאפשר חיזוי שברים בחומרים עם נזקי שטח.",
+        "en": "A new stochastic phase-field model representing depth-dependent material statistics, enabling fracture prediction in materials with surface damage."
+      },
+      "defense_app": {
+        "he": "שיפור חיזוי השרידות של מיגון קרמי וראדומים החשופים לשחיקה או נזקים סביבתיים.",
+        "en": "Improving survivability prediction for ceramic armor and radomes exposed to erosion or environmental damage."
+      },
+      "israel": {
+        "he": "חיוני לפיתוח ושיפור מיגון בליסטי מתקדם לכוחות היבשה והאוויר.",
+        "en": "Essential for developing and improving advanced ballistic protection for ground and air forces."
+      },
+      "photo_local": "img/2027-01-01-science/S9.jpg",
+      "photo_url": "https://arxiv.org/html/2612.39246v1/solid_sharp.png",
+      "photo_credit_en": "Figure / Photo: arXiv Hypersonic Materials & UWBG",
+      "photo_credit_he": "איור / תמונה: arXiv Hypersonic Materials & UWBG"
+    }
+  ]
+}
