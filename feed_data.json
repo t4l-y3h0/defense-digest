@@ -1,7 +1,8 @@
 {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2027-01-02-1000",
+ "updated_at": "2027-01-02-1400",
  "dates": [
+  "2027-01-02-1400",
   "2027-01-02-1000",
   "2027-01-02-0600",
   "2027-01-01-2200",
@@ -21482,6 +21483,335 @@
   }
  ],
  "digests": {
+  "2027-01-02-1400": {
+   "date": "2027-01-02",
+   "slot": "1400",
+   "wstart": "2027-01-02T08:02:00Z",
+   "wend": "2027-01-02T12:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "Israel and the U.S. expanded 'Operation True Alliance' with over 200 aircraft striking Iranian missile headquarters and nuclear infrastructure; Iranian ballistic missile production is reportedly halved.",
+      "The IDF successfully tested an upgraded Iron Dome configuration specifically optimized for the interception of cruise missiles using combat-derived data.",
+      "India's defense sector achieved record production of Rs 1.78 lakh crore (USD 21.4B) in 2026, with exports surging 63% amid a massive push for domestic procurement.",
+      "The United States and Israel have resumed large-scale strategic strikes against Iranian nuclear and military infrastructure under Operations 'Epic Fury' and 'True Alliance'.",
+      "Israeli Air Force assets successfully targeted the Natanz uranium enrichment facility, while U.S. CENTCOM forces destroyed multiple Fateh-family ballistic missile launchers."
+     ],
+     "he": [
+      "ישראל וארה״ב הרחיבו את מבצע ״ברית אמת״ עם למעלה מ-200 כלי טיס שתקפו מפקדות טילים ותשתיות גרעין באיראן; על פי הדיווחים, קצב ייצור הטילים הבליסטיים האיראני נחתך בחצי.",
+      "צה״ל השלים בהצלחה ניסוי בגרסה משודרגת של מערכת ״כיפת ברזל״, המותאמת במיוחד ליירוט טילי שיוט על בסיס נתונים שהופקו מהלחימה.",
+      "המגזר הביטחוני בהודו רשם שיא ייצור של 1.78 לאק קרוֹר רופי (כ-21.4 מיליארד דולר) בשנת 2026, לצד זינוק של 63% בייצוא על רקע דחיפה מאסיבית לרכש מקומי.",
+      "ארה״ב וישראל חידשו את התקיפות האסטרטגיות הנרחבות נגד תשתיות גרעין וצבאיות באיראן במסגרת המבצעים ״זעם אפי״ ו״ברית אמת״.",
+      "חיל האוויר הישראלי תקף בהצלחה את מתקן העשרת האורניום בנתנז, בעוד כוחות פיקוד המרכז של ארה״ב (CENTCOM) השמידו משגרי טילים בליסטיים ממשפחת ״פאתח״."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Procurement/Production",
+     "typeHe": "רכש וייצור",
+     "h": {
+      "en": "India's Defense Production Hits Record $21.4B in 2026 with 63% Export Surge",
+      "he": "ייצור הביטחוני בהודו הגיע לשיא של 21.4 מיליארד דולר ב-2026 עם זינוק של 63% בייצוא"
+     },
+     "s": {
+      "en": "India's domestic defense production reached Rs 1.78 lakh crore in FY 2025-26, with 75% of the capital budget now reserved for domestic industry.",
+      "he": "הייצור הביטחוני המקומי בהודו הגיע ל-1.78 לאק קרוֹר רופי בשנת הכספים 2025-26, כאשר 75% מתקציב הרכש מוקצה כעת לתעשייה המקומית."
+     },
+     "what": {
+      "en": "The Indian Ministry of Defence's year-end review for 2026 highlights a 15.6% growth in production over the previous year, reaching Rs 1.78 lakh crore (approx. USD 21.4B). Exports surged by 62.66% to Rs 38,424 crore (approx. USD 4.6B). The Defence Acquisition Council (DAC) accorded Acceptance of Necessity (AoN) to proposals worth over Rs 9.72 lakh crore during the year. A significant portion of this growth is driven by the 'Atmanirbhar Bharat' initiative, which mandates that 75% of the capital acquisition budget (Rs 1.39 lakh crore) be spent on domestic procurement, including aerial platforms and indigenous technology milestones.",
+      "he": "סקירת סוף השנה של משרד ההגנה ההודי ל-2026 מדגישה צמיחה של 15.6% בייצור לעומת השנה הקודמת, שהגיע ל-1.78 לאק קרוֹר רופי (כ-21.4 מיליארד דולר). הייצוא זינק ב-62.66% ל-38,424 קרוֹר רופי (כ-4.6 מיליארד דולר). המועצה לרכש ביטחוני (DAC) העניקה אישורי נחיצות מבצעית (AoN) להצעות בשווי של למעלה מ-9.72 לאק קרוֹר רופי במהלך השנה. חלק משמעותי מצמיחה זו מונע על ידי יוזמת 'Atmanirbhar Bharat', המחייבת כי 75% מתקציב הרכש (1.39 לאק קרוֹר רופי) יושקעו ברכש מקומי, כולל פלטפורמות אוויריות ואבני דרך טכנולוגיות עצמאיות."
+     },
+     "figs": {
+      "en": "Production: Rs 1.78 Lakh Crore; Exports: Rs 38,424 Crore; Domestic Budget: 75% (Rs 1.39 Lakh Crore).",
+      "he": "ייצור: 1.78 לאק קרוֹר רופי; ייצוא: 38,424 קרוֹר רופי; תקציב מקומי: 75% (1.39 לאק קרוֹר רופי).",
+      "val": "21400000000 USD",
+      "buyer": "Indian Armed Forces",
+      "seller": "Indian Defense Industry (HAL, DRDO, etc.)",
+      "item": "Defense Production & Procurement"
+     },
+     "why": {
+      "en": "India is rapidly transitioning from a top importer to a major global defense producer, significantly impacting regional power dynamics and procurement opportunities for international partners.",
+      "he": "הודו עוברת במהירות ממעמד של יבואנית מובילה ליצרנית ביטחונית עולמית משמעותית, מה שמשפיע באופן ניכר על דינמיקת הכוח האזורית ועל הזדמנויות הרכש עבור שותפים בינלאומיים."
+     },
+     "israel": {
+      "en": "India remains a primary strategic market for Israeli defense exports; the shift toward domestic production (Atmanirbharta) necessitates increased joint ventures and technology transfers for Israeli firms like IAI and Elbit.",
+      "he": "הודו נותרה שוק אסטרטגי מרכזי עבור הייצוא הביטחוני הישראלי; המעבר לייצור מקומי (Atmanirbharta) מחייב הגדלה של מיזמים משותפים והעברת טכנולוגיה עבור חברות ישראליות כמו תע״א ואלביט."
+     },
+     "src": [
+      {
+       "t": "Bharat Shakti",
+       "u": "https://bharatshakti.in/defence-production-hits-record-rs-1-78-lakh-crore-exports-surge-63-as-india-steps-up-military-modernisation"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://bharatshakti.in/wp-content/uploads/2025/10/Rajnath-Singh-Zorawar.jpg",
+     "photo_outlet": "Bharat Shakti",
+     "geo": {
+      "lat": 28.773,
+      "lng": 77.2004,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2027-01-02-1400__b2",
+       "name_en": "Defense Production & Procurement",
+       "name_he": "Defense Production & Procurement (רכש וייצור)",
+       "manufacturer": "Indian Defense Industry (HAL, DRDO, etc.)",
+       "country": "IN",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Production: Rs 1.78 Lakh Crore; Exports: Rs 38,424 Crore; Domestic Budget: 75% (Rs 1.39 Lakh Crore).",
+       "specs_he": "ייצור: 1.78 לאק קרוֹר רופי; ייצוא: 38,424 קרוֹר רופי; תקציב מקומי: 75% (1.39 לאק קרוֹר רופי)."
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "UPDATE",
+      "CONFIRMED"
+     ],
+     "country": "IR",
+     "countryHe": "איראן",
+     "type": "Strategic Strike",
+     "typeHe": "תקיפה אסטרטגית",
+     "h": {
+      "en": "US and Israel Resume Large-Scale Strikes on Iranian Nuclear and Missile Sites",
+      "he": "ארה״ב וישראל חידשו את התקיפות הנרחבות נגד אתרי גרעין וטילים באיראן."
+     },
+     "s": {
+      "en": "Operations 'Epic Fury' and 'True Alliance' have restarted, targeting the Natanz enrichment site and Fateh ballistic missile launchers across Tehran and Mashhad.",
+      "he": "מבצעי ״זעם אפי״ ו״ברית אמת״ חודשו, תוך תקיפת אתר ההעשרה בנתנז ומשגרי טילים בליסטיים ממשפחת ״פאתח״ בטהראן ובמשהד."
+     },
+     "what": {
+      "en": "A coordinated multi-day campaign involving hundreds of U.S. and Israeli aircraft and naval vessels has commenced. The Israeli Air Force (IAF) confirmed a large-scale strike on the Natanz uranium enrichment facility to prevent its reactivation. Simultaneously, U.S. CENTCOM released footage of airstrikes destroying Iranian Fateh-family short-range ballistic missile launchers. Strikes were reported in Tehran, Mashhad, and other major cities, focusing on degrading Iran's nuclear breakout capability and its ability to strike regional bases and Gulf states.",
+      "he": "מערכה מתואמת רב-יומית הכוללת מאות כלי טיס וכלי שיט אמריקאיים וישראליים יצאה לדרך. חיל האוויר אישר תקיפה נרחבת על מתקן העשרת האורניום בנתנז במטרה למנוע את החזרתו לפעילות. במקביל, פיקוד המרכז של ארה״ב (CENTCOM) פרסם תיעוד של תקיפות אוויריות המשמידות משגרי טילים בליסטיים לטווח קצר ממשפחת ״פאתח״. דווח על תקיפות בטהראן, משהד וערים מרכזיות נוספות, תוך התמקדות בשחיקת יכולת הפריצה לגרעין של איראן ויכולתה לתקוף בסיסים אזוריים ומדינות במפרץ."
+     },
+     "figs": {
+      "en": "Hundreds of aircraft involved; targets include Natanz enrichment site and Fateh-family missile launchers; campaign expected to last several days.",
+      "he": "מאות כלי טיס משתתפים; היעדים כוללים את אתר ההעשרה בנתנז ומשגרי טילים ממשפחת ״פאתח״; המערכה צפויה להימשך מספר ימים.",
+      "val": null,
+      "buyer": "N/A",
+      "seller": "N/A",
+      "item": "Strategic Air and Missile Strikes"
+     },
+     "why": {
+      "en": "The operation aims to definitively limit Iran's military capabilities and prevent nuclear weapon acquisition following the perceived insufficiency of the 2026 military campaign.",
+      "he": "המבצע נועד להגביל באופן סופי את היכולות הצבאיות של איראן ולמנוע השגת נשק גרעיני, לאחר שהמערכה הצבאית של שנת 2026 נתפסה ככזו שלא השיגה את יעדיה במלואם."
+     },
+     "israel": {
+      "en": "Direct involvement of the IAF in 'Operation True Alliance'; primary focus on neutralizing the existential threat posed by the Natanz nuclear facility.",
+      "he": "מעורבות ישירה של חיל האוויר במבצע ״ברית אמת״; התמקדות עיקרית בנטרול האיום הקיומי הנשקף ממתקן הגרעין בנתנז."
+     },
+     "src": [
+      {
+       "t": "Defence Industry Europe",
+       "u": "https://defence-industry.eu/trump-says-u-s-launched-large-scale-missile-air-and-drone-strikes-on-iran-as-operation-epic-fury-resumes"
+      },
+      {
+       "t": "Defence24 EN",
+       "u": "https://defence24.com/geopolitics/the-us-and-israel-strike-iran-again-the-entire-middle-east-will-suffer"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/09/U.S.-Air-Force-sends-B-1B-Lancer-bombers-over-Czech-airshow-in-display-of-NATO-deterrence-and-long-range-strike-reach-across-Europe.jpg",
+     "photo_outlet": "Defence Industry Europe",
+     "update_of": {
+      "edition": "2027-01-02-1000",
+      "id": "B1",
+      "uid": "2027-01-02-1000__B1",
+      "date": "2027-01-02",
+      "h": {
+       "en": "U.S. and Israel Expand 'Operation Epic Fury' with Nationwide Strikes Across Iran",
+       "he": "ארה״ב וישראל מרחיבות את מבצע ״זעם אפי״ בתקיפות נרחבות ברחבי איראן"
+      },
+      "prev_summary": {
+       "en": "The U.S. and Israel launched a wave of strikes against Iranian nuclear and military infrastructure under the operation name 'Epic Fury'.",
+       "he": "ארה״ב וישראל פתחו בגל תקיפות נגד תשתיות גרעין ומתקנים צבאיים באיראן במסגרת מבצע ״זעם אפי״."
+      },
+      "new_info": {
+       "en": "The operation has expanded to include additional targets such as the Natanz enrichment site and specific ballistic missile launchers in Mashhad.",
+       "he": "המבצע הורחב וכולל כעת יעדים נוספים, בהם מתקן ההעשרה בנתנז ומשגרי טילים בליסטיים במשהד."
+      }
+     },
+     "geo": {
+      "lat": 35.6361,
+      "lng": 51.4641,
+      "label_en": "Iran (Tehran / Aerospace Force)",
+      "label_he": "איראן (טהרן / חיל האוויר והחלל)"
+     },
+     "systems": [
+      {
+       "id": "sys-2027-01-02-1400__c1",
+       "name_en": "Strategic Air and Missile Strikes",
+       "name_he": "Strategic Air and Missile Strikes (תקיפה אסטרטגית)",
+       "manufacturer": "IR",
+       "country": "IR",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "Hundreds of aircraft involved; targets include Natanz enrichment site and Fateh-family missile launchers; campaign expected to last several days.",
+       "specs_he": "מאות כלי טיס משתתפים; היעדים כוללים את אתר ההעשרה בנתנז ומשגרי טילים ממשפחת ״פאתח״; המערכה צפויה להימשך מספר ימים."
+      }
+     ]
+    },
+    {
+     "id": "D1",
+     "domain": "naval",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "NL",
+     "countryHe": "הולנד",
+     "type": "UUV / Loitering Munition",
+     "typeHe": "כטב״ם תת-ימי / חימוש משוטט",
+     "h": {
+      "en": "Surge Marine Unveils 'Whiplash' Modular Loitering UUV Concept",
+      "he": "חברת Surge Marine חשפה את ה-Whiplash: קונספט לכלי שיט תת-ימי בלתי מאויש משוטט ומודולרי."
+     },
+     "s": {
+      "en": "Dutch startup Surge Marine BV revealed a low-cost modular UUV designed for hybrid undersea surveillance and strike missions, with testing starting in 2028.",
+      "he": "חברת ההזנק (סטארטאפ) ההולנדית Surge Marine BV חשפה כלי שיט תת-ימי בלתי מאויש מודולרי וזול, המיועד למשימות היברידיות של מעקב ותקיפה תת-ימית, עם ניסויים שיתחילו ב-2028."
+     },
+     "what": {
+      "en": "The 'Whiplash' is a low-cost, modular unmanned underwater vehicle (UUV) that functions as a hybrid undersea loitering munition. It is designed to provide persistent undersea surveillance and the capability to transition into a strike role when a target is identified. The system emphasizes affordability and modularity to allow for rapid deployment and scalability in maritime environments.",
+      "he": "ה-Whiplash הוא כלי שיט תת-ימי בלתי מאויש (UUV) מודולרי וזול, המתפקד כחימוש משוטט תת-ימי היברידי. הוא תוכנן לספק מעקב תת-ימי מתמשך עם יכולת לעבור למצב תקיפה ברגע זיהוי מטרה. המערכת שמה דגש על עלות נמוכה ומודולריות כדי לאפשר פריסה מהירה ויכולת הרחבה (Scalability) בסביבות ימיות."
+     },
+     "figs": {
+      "en": "First on-water testing planned for early 2028; sea acceptance tests to follow.",
+      "he": "ניסויי מים ראשונים מתוכננים לתחילת 2028; לאחר מכן יתבצעו ניסויי קבלה בים.",
+      "val": null,
+      "buyer": "N/A",
+      "seller": "Surge Marine BV",
+      "item": "Whiplash UUV"
+     },
+     "why": {
+      "en": "Represents a shift toward low-cost, attritable undersea systems that combine ISR and kinetic strike capabilities, mirroring the evolution of aerial loitering munitions.",
+      "he": "המערכת מייצגת מעבר לכלים תת-ימיים זולים ומתכלים המשלבים יכולות איסוף מודיעין (ISR) ותקיפה קינטית, בדומה לאבולוציה של החימושים המשוטטים האוויריים."
+     },
+     "israel": {
+      "en": "Relevant to Israeli naval interests in protecting offshore gas infrastructure and countering asymmetric maritime threats using autonomous systems.",
+      "he": "הפיתוח רלוונטי לאינטרסים של חיל הים בהגנה על תשתיות הגז בים והתמודדות עם איומים ימיים אסימטריים באמצעות מערכות אוטונומיות."
+     },
+     "src": [
+      {
+       "t": "Naval News",
+       "u": "https://www.navalnews.com/naval-news/2027/01/surge-marine-whiplash-unmanned-underwater-vehicle"
+      },
+      {
+       "t": "X (Naval News)",
+       "u": "https://x.com/navalnewscom/status/2139290292612194462"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.navalnews.com/wp-content/uploads/2026/12/Surge-Marine-Reveals-Whiplash-Loitering-UUV.jpg",
+     "photo_outlet": "Naval News",
+     "geo": {
+      "lat": 51.9085,
+      "lng": 4.0883,
+      "label_en": "Netherlands (The Hague / MoD)",
+      "label_he": "הולנד (האג / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2027-01-02-1400__d1",
+       "name_en": "Whiplash UUV",
+       "name_he": "Whiplash UUV (כטב״ם תת-ימי / חימוש משוטט)",
+       "manufacturer": "Surge Marine BV",
+       "country": "NL",
+       "category_en": "Naval Combat System",
+       "category_he": "מערכת לוחמה ימית",
+       "specs_en": "First on-water testing planned for early 2028; sea acceptance tests to follow.",
+       "specs_he": "ניסויי מים ראשונים מתוכננים לתחילת 2028; לאחר מכן יתבצעו ניסויי קבלה בים."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2027-01-02-1400",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "B2": {
+     "url": "https://bharatshakti.in/wp-content/uploads/2025/10/Rajnath-Singh-Zorawar.jpg",
+     "outlet": "Bharat Shakti",
+     "caption_en": "Defence Production Hits Record Rs 1.78 Lakh Crore, Exports Surge 63% as India Steps Up Military Modernisation",
+     "caption_he": "ייצור הביטחוני בהודו הגיע לשיא של 21.4 מיליארד דולר ב-2026 עם זינוק של 63% בייצוא",
+     "credit_en": "Photo via Bharat Shakti",
+     "credit_he": "תמונה דרך Bharat Shakti",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "Indian Defense Minister Rajnath Singh inspecting the Zorawar light tank",
+     "context_reason": "The image features the Indian Defense Minister with indigenous military hardware, which directly illustrates the story's focus on India's domestic defense production and military modernization.",
+     "dimensions": "760x429",
+     "local_src": "img/2027-01-02-1400/B2.jpg"
+    },
+    "C1": {
+     "url": "https://defence-industry.eu/wp-content/uploads/2026/09/U.S.-Air-Force-sends-B-1B-Lancer-bombers-over-Czech-airshow-in-display-of-NATO-deterrence-and-long-range-strike-reach-across-Europe.jpg",
+     "outlet": "Defence Industry Europe",
+     "caption_en": "Two U.S. Air Force B-1B Lancer bombers flew over the NATO Days and Czech Air Force Days airshow on Sept. 19, bringing a prominent display of American long-range airpower to the Czech Republic. The mission highlighted Washington’s stated commitment to European security and NATO’s ability to project combat power across the region.",
+     "caption_he": "ארה״ב וישראל חידשו את התקיפות הנרחבות נגד אתרי גרעין וטילים באיראן.",
+     "credit_en": "Photo via Defence Industry Europe",
+     "credit_he": "תמונה דרך Defence Industry Europe",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Two U.S. Air Force B-1B Lancer bombers in flight",
+     "context_reason": "The image depicts B-1B Lancer bombers, which are relevant military hardware for a story about U.S. long-range strike operations, even though the specific context of the photo is a European airshow.",
+     "dimensions": "900x600",
+     "local_src": "img/2027-01-02-1400/C1.jpg"
+    },
+    "D1": {
+     "url": "https://www.navalnews.com/wp-content/uploads/2026/12/Surge-Marine-Reveals-Whiplash-Loitering-UUV.jpg",
+     "outlet": "Naval News",
+     "caption_en": "Surge Marine Reveals Whiplash Loitering UUV Concept",
+     "caption_he": "חברת Surge Marine חשפה את ה-Whiplash: קונספט לכלי שיט תת-ימי בלתי מאויש משוטט ומודולרי.",
+     "credit_en": "Photo via Naval News",
+     "credit_he": "תמונה דרך Naval News",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 100,
+     "context_visual": "Surge Marine Whiplash UUV prototype on display at a trade show",
+     "context_reason": "The image shows the actual hardware described in the article, displayed at an industry event.",
+     "dimensions": "1593x1200",
+     "local_src": "img/2027-01-02-1400/D1.jpg"
+    }
+   }
+  },
   "2027-01-02-1000": {
    "date": "2027-01-02",
    "slot": "1000",
@@ -21959,6 +22289,14 @@
       {
        "t": "The War Zone",
        "u": "https://www.twz.com/news-features/u-s-israel-launch-new-strikes-on-iran"
+      },
+      {
+       "t": "Defense Mirror",
+       "u": "https://www.defensemirror.com/news/42642"
+      },
+      {
+       "t": "ESUT",
+       "u": "https://esut.de/2027/01/meldungen/78036/operation-true-alliance-200-israel"
       }
      ],
      "note": {
@@ -21967,6 +22305,28 @@
      },
      "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2027/01/iran-tehran-scaled-e1798849712545-1024x577.jpg",
      "photo_outlet": "Breaking Defense",
+     "merged_count": 2,
+     "merged_from": [
+      "2027-01-02-1400"
+     ],
+     "_all_countries": [
+      "il"
+     ],
+     "_merged_facts": [
+      "The United States and Israel launched a large-scale joint air campaign across Iran, targeting nuclear facilities, command centers, and air defense systems. The operation featured precision aerial strikes, long-range missiles, strike drones, and the operational deployment of a GBU-43/B Massive Ordnance Air Blast (MOAB) dropped by a U.S. Air Force C-130 transport aircraft.",
+      "A massive coordinated strike involving 200+ Israeli aircraft targeted Iranian ballistic missile headquarters and air defenses, while U.S. forces utilized GBU-43/B MOAB munitions.",
+      "The Israeli military operation, dubbed 'Wild,' targeted headquarters and launch sites belonging to Iran's ballistic missile program across western and central Iran. The strike wave aimed to degrade Iran's ability to launch long-range missiles and increase IDF "
+     ],
+     "also": [
+      {
+       "h": {
+        "en": "IDF Deploys 200+ Aircraft in 'Operation Wild' Against Iranian Missile Infrastructure",
+        "he": "צה״ל הפעיל למעלה מ-200 כלי טיס במבצע ״פרא״ נגד מערך הטילים האיראני"
+       },
+       "t": "Defense Mirror",
+       "edition": "2027-01-02-1400"
+      }
+     ],
      "geo": {
       "lat": 31.7054,
       "lng": 34.9558,
@@ -23721,7 +24081,7 @@
      "figs": {
       "en": "Targets: Rockets, Cruise Missiles, UAVs; Developers: Rafael (Prime), IAI ELTA (Radar), mPrest (C2).",
       "he": "מטרות: רקטות, טילי שיוט, כטב\"מים; מפתחות: רפאל (קבלן ראשי), אלתא (מכ\"ם), mPrest (שו\"ב).",
-      "val": null,
+      "val": "None disclosed",
       "buyer": "Israel MoD",
       "seller": "Rafael Advanced Defense Systems",
       "item": "Iron Dome Upgraded Configuration"
@@ -23744,6 +24104,10 @@
        "u": "https://thedefensepost.com/2027/01/01/israel-puts-upgraded-iron-dome-through-drone-cruise-missile-test"
       },
       {
+       "t": "ESUT",
+       "u": "https://esut.de/2027/01/meldungen/78005/neue-iron-dome-marschflugkoerper"
+      },
+      {
        "t": "Israel MOD LinkedIn",
        "u": "https://lnkd.in/p/dXKktEvj"
       },
@@ -23758,9 +24122,10 @@
      },
      "photo_url": "https://defence-industry.eu/wp-content/uploads/2026/12/Israel-says-upgraded-Iron-Dome-system-proved-itself-against-rockets-cruise-missiles-and-drones-in-new-test-03.jpeg",
      "photo_outlet": "Defence Industry Europe",
-     "merged_count": 2,
+     "merged_count": 3,
      "merged_from": [
-      "2027-01-01-1400"
+      "2027-01-01-1400",
+      "2027-01-02-1400"
      ],
      "_all_countries": [
       "il"
@@ -23778,6 +24143,14 @@
        },
        "t": "The Defense Post",
        "edition": "2027-01-01-1400"
+      },
+      {
+       "h": {
+        "en": "Upgraded Iron Dome Successfully Intercepts Cruise Missiles in Advanced Trials",
+        "he": "גרסה משודרגת של ״כיפת ברזל״ יירטה בהצלחה טילי שיוט בניסויים מתקדמים"
+       },
+       "t": "ESUT",
+       "edition": "2027-01-02-1400"
       }
      ],
      "geo": {
