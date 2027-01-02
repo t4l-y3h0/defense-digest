@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2027-01-02-0600",
+ "updated_at": "2027-01-02-1000",
  "dates": [
+  "2027-01-02-1000",
   "2027-01-02-0600",
   "2027-01-01-2200",
   "2027-01-01-1800",
@@ -21481,6 +21482,403 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2027-01-02-1000": {
+   "date": "2027-01-02",
+   "slot": "1000",
+   "wstart": "2027-01-02T04:02:00Z",
+   "wend": "2027-01-02T08:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "The U.S. and Israel have escalated 'Operation Epic Fury' with a massive new wave of aerial strikes across Iran, targeting nuclear facilities and IRGC infrastructure.",
+      "U.S. forces deployed the GBU-43/B Massive Ordnance Air Blast (MOAB) for the first time since 2017, destroying an IRGC naval outpost on Farsi Island.",
+      "Regional air defenses in the UAE and Saudi Arabia successfully intercepted multiple Iranian ballistic missile retaliations targeting critical infrastructure and air bases.",
+      "France has initiated development of the COMETE long-range air-to-air missile to ensure the Rafale fighter's interception autonomy from multinational export restrictions.",
+      "Israel and the United States have launched a renewed joint military campaign against Iranian nuclear and military infrastructure under operations 'True Alliance' and 'Epic Fury'."
+     ],
+     "he": [
+      "ארה״ב וישראל הסלימו את מבצע ״זעם אפי״ (Operation Epic Fury) בגל תקיפות אוויריות נרחב ברחבי איראן, תוך פגיעה במתקני גרעין ובתשתיות של משמרות המהפכה.",
+      "כוחות ארה״ב הטילו את פצצת ה-GBU-43/B (״אם כל הפצצות״) לראשונה מאז 2017, והשמידו מוצב ימי של משמרות המהפכה באי פארסי.",
+      "מערכות הגנה אווירית באיחוד האמירויות ובסעודיה יירטו בהצלחה מספר טילים בליסטיים ששיגרה איראן כנקמה לעבר תשתיות קריטיות ובסיסי חיל אוויר.",
+      "צרפת החלה בפיתוח טיל האוויר-אוויר ארוך הטווח COMETE, שנועד להעניק למטוסי הרפאל עצמאות מבצעית ביירוט, ללא תלות במגבלות ייצוא רב-לאומיות.",
+      "ישראל וארצות הברית פתחו במערכה צבאית משותפת ומחודשת נגד תשתיות גרעין וצבא באיראן תחת המבצעים ״ברית אמת״ ו-״זעם אפי״."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "A1",
+     "domain": "air",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "AE, SA, IR",
+     "countryHe": "איחוד האמירויות, סעודיה, איראן",
+     "type": "Air Defense",
+     "typeHe": "הגנה אווירית",
+     "h": {
+      "en": "UAE and Saudi Arabia Intercept Iranian Ballistic Missiles Following Strikes",
+      "he": "איחוד האמירויות וסעודיה יירטו טילים בליסטיים איראניים בעקבות התקיפות"
+     },
+     "s": {
+      "en": "Air defense systems in Dubai, Abu Dhabi, and Saudi Arabia engaged multiple threats as the IRGC claimed strikes on Al Minhad Air Base.",
+      "he": "מערכות הגנה אווירית בדובאי, באבו דאבי ובסעודיה התמודדו עם מספר איומים, בעוד משמרות המהפכה טענו לפגיעה בבסיס חיל האוויר אל-מינהאד."
+     },
+     "what": {
+      "en": "UAE air defenses intercepted missiles over Dubai and Abu Dhabi starting at 4:23 AM local time. Saudi Arabia confirmed shooting down five Iranian ballistic missiles. The IRGC claimed to have targeted infrastructure and fuel tanks at Al Minhad Air Base (24km south of Dubai). Airspace closures led to significant flight cancellations at DXB and DWC airports. Kuwait, Bahrain, and Qatar also activated defense protocols following reports of explosions.",
+      "he": "מערכות ההגנה האווירית של איחוד האמירויות יירטו טילים מעל דובאי ואבו דאבי החל מהשעה 04:23 (שעון מקומי). סעודיה אישרה כי הפילה חמישה טילים בליסטיים איראניים. משמרות המהפכה טענו כי תקפו תשתיות ומכלי דלק בבסיס אל-מינהאד (24 ק״מ דרומית לדובאי). סגירת המרחב האווירי הובילה לביטולי טיסות נרחבים בנמלי התעופה DXB ו-DWC. כווית, בחריין וקטאר הפעילו אף הן פרוטוקולי הגנה בעקבות דיווחים על פיצוצים."
+     },
+     "figs": {
+      "en": "Saudi Interceptions: 5 ballistic missiles; UAE Alerts: 2 major phone alerts (04:23 and 05:42).",
+      "he": "יירוטים בסעודיה: 5 טילים בליסטיים; התרעות באמירויות: 2 התרעות טלפוניות מרכזיות (04:23 ו-05:42).",
+      "val": null,
+      "buyer": "UAE, Saudi Arabia",
+      "seller": "N/A",
+      "item": "Ballistic Missile Defense Systems"
+     },
+     "why": {
+      "en": "The successful interceptions demonstrate the readiness of the regional integrated air and missile defense (IAMD) architecture against large-scale Iranian retaliation.",
+      "he": "היירוטים המוצלחים מעידים על מוכנות ארכיטקטורת ההגנה האווירית והטילים המשולבת (IAMD) באזור מפני תגובה איראנית רחבת היקף."
+     },
+     "israel": {
+      "en": "The regional escalation directly impacts Israeli security interests and validates the importance of the 'Middle East Air Defense' (MEAD) alliance.",
+      "he": "ההסלמה האזורית משפיעה ישירות על האינטרסים הביטחוניים של ישראל ומאששת את חשיבות ברית ״ההגנה האווירית של המזרח התיכון״ (MEAD)."
+     },
+     "src": [
+      {
+       "t": "Defense Mirror",
+       "u": "https://www.defensemirror.com/news/42640"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://defensemirror.com/uploads//news/big/screensho_1798865736.png",
+     "photo_outlet": "Defense Mirror",
+     "geo": {
+      "lat": 24.5416,
+      "lng": 54.5746,
+      "label_en": "UAE (Abu Dhabi / EDGE Group)",
+      "label_he": "איחוד האמירויות (אבו דאבי / EDGE)"
+     },
+     "systems": [
+      {
+       "id": "sys-2027-01-02-1000__a1",
+       "name_en": "Ballistic Missile Defense Systems",
+       "name_he": "Ballistic Missile Defense Systems (הגנה אווירית)",
+       "manufacturer": "AE, SA, IR",
+       "country": "AE, SA, IR",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Saudi Interceptions: 5 ballistic missiles; UAE Alerts: 2 major phone alerts (04:23 and 05:42).",
+       "specs_he": "יירוטים בסעודיה: 5 טילים בליסטיים; התרעות באמירויות: 2 התרעות טלפוניות מרכזיות (04:23 ו-05:42)."
+      }
+     ]
+    },
+    {
+     "id": "A2",
+     "domain": "air",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "FR",
+     "countryHe": "צרפת",
+     "type": "Air-to-Air Missile",
+     "typeHe": "טיל אוויר-אוויר",
+     "h": {
+      "en": "France Develops COMETE Missile to Restore Rafale Interception Autonomy",
+      "he": "צרפת מפתחת את טיל ה-COMETE להשבת העצמאות המבצעית של מטוס הרפאל"
+     },
+     "s": {
+      "en": "The national COMETE program aims to provide a long-range air-to-air capability independent of multinational European export approvals.",
+      "he": "תוכנית ה-COMETE הלאומית נועדה לספק יכולת אוויר-אוויר לטווח ארוך שאינה תלויה באישור ייצוא של מדינות אירופיות אחרות."
+     },
+     "what": {
+      "en": "France is preparing the COMETE, a sovereign long-range air-to-air missile intended for the Rafale fighter. While the current Meteor missile is highly capable, its production involves six European nations, creating export bottlenecks (e.g., to Egypt and Serbia). COMETE will ensure France retains full autonomy in high-end interception. It is designed to compete with the latest long-range weapons from the U.S., Russia, and China, while complementing the future Franco-British successor to the Meteor.",
+      "he": "צרפת מפתחת את ה-COMETE, טיל אוויר-אוויר ריבוני לטווח ארוך המיועד למטוסי הרפאל. בעוד שטיל ה-Meteor הנוכחי הוא בעל יכולות גבוהות, ייצורו מערב שש מדינות אירופיות, מה שיוצר צווארי בקבוק בייצוא (למשל למצרים ולסרביה). ה-COMETE יבטיח לצרפת עצמאות מלאה ביירוט מתקדם. הוא מתוכנן להתחרות בנשק ארוך הטווח החדיש ביותר של ארה״ב, רוסיה וסין, תוך השלמת היורש הפרנקו-בריטי העתידי של ה-Meteor."
+     },
+     "figs": {
+      "en": "Target Platform: Rafale; Strategic Goal: Export autonomy and range parity with US/China.",
+      "he": "פלטפורמת יעד: רפאל; יעד אסטרטגי: עצמאות בייצוא והשוואת טווחים מול ארה״ב וסין.",
+      "val": null,
+      "buyer": "French Air and Space Force",
+      "seller": "French Defense Industry (MBDA France focus)",
+      "item": "COMETE Air-to-Air Missile"
+     },
+     "why": {
+      "en": "This move highlights a shift toward strategic autonomy in Europe, where major powers seek to decouple critical combat capabilities from complex multinational industrial structures.",
+      "he": "מהלך זה מדגיש את המעבר לעבר עצמאות אסטרטגית באירופה, כאשר מעצמות מבקשות לנתק יכולות לחימה קריטיות ממבנים תעשייתיים רב-לאומיים מורכבים."
+     },
+     "israel": {
+      "en": "The development of sovereign European long-range missiles may shift the competitive landscape for Israeli air-to-air solutions like the I-Derby ER in third-party markets.",
+      "he": "פיתוח טילים אירופיים ריבוניים לטווח ארוך עשוי לשנות את הנוף התחרותי עבור פתרונות אוויר-אוויר ישראליים, דוגמת ה-I-Derby ER, בשווקים זרים."
+     },
+     "src": [
+      {
+       "t": "Meta-Defense EN",
+       "u": "https://meta-defense.fr/en/2027/01/02/france-comete-missile-rafale-interception-autonomy"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://meta-defense.fr/wp-content/uploads/2026/11/rafale_meteor.jpg",
+     "photo_outlet": "Meta-Defense EN",
+     "geo": {
+      "lat": 48.7182,
+      "lng": 2.4688,
+      "label_en": "France (DGA / Paris)",
+      "label_he": "צרפת (DGA / פריז)"
+     },
+     "systems": [
+      {
+       "id": "sys-2027-01-02-1000__a2",
+       "name_en": "COMETE Air-to-Air Missile",
+       "name_he": "COMETE Air-to-Air Missile (טיל אוויר-אוויר)",
+       "manufacturer": "French Defense Industry (MBDA France focus)",
+       "country": "FR",
+       "category_en": "Air & Missile Defense System",
+       "category_he": "מערכת הגנה אווירית ויירוט",
+       "specs_en": "Target Platform: Rafale; Strategic Goal: Export autonomy and range parity with US/China.",
+       "specs_he": "פלטפורמת יעד: רפאל; יעד אסטרטגי: עצמאות בייצוא והשוואת טווחים מול ארה״ב וסין."
+      }
+     ]
+    },
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "UPDATE"
+     ],
+     "country": "US, IL, IR",
+     "countryHe": "ארה״ב, ישראל, איראן",
+     "type": "Aerial Campaign",
+     "typeHe": "מערכה אווירית",
+     "h": {
+      "en": "U.S. and Israel Expand 'Operation Epic Fury' with Nationwide Strikes Across Iran",
+      "he": "ארה״ב וישראל מרחיבות את מבצע ״זעם אפי״ בתקיפות נרחבות ברחבי איראן"
+     },
+     "s": {
+      "en": "A fresh wave of military strikes involving missiles, aircraft, and drones targeted IRGC assets and nuclear sites in Tehran, Isfahan, and Tabriz.",
+      "he": "גל תקיפות חדש הכולל טילים, כלי טיס וכטב״מים פגע בנכסי משמרות המהפכה ובאתרי גרעין בטהראן, באספהאן ובתבריז."
+     },
+     "what": {
+      "en": "The operation, confirmed by President Trump and the IDF, targeted the degradation of Iran's nuclear program and IRGC capabilities. Explosions were reported in central, western, and eastern Tehran, as well as Tabriz, Khorramabad, Hamedan, and Mashhad. A petrochemical plant in Sanandaj was also struck. CENTCOM has urged Iranian civilians to avoid IRGC facilities as combat operations continue.",
+      "he": "המבצע, שאושר על ידי הנשיא טראמפ וצה״ל, נועד לפגוע בתוכנית הגרעין האיראנית וביכולות משמרות המהפכה. פיצוצים דווחו במרכז, במערב ובמזרח טהראן, וכן בתבריז, בחורמאבאד, בהמדאן ובמשחד. מפעל פטרוכימי בסננדג׳ הותקף אף הוא. פיקוד המרכז של ארה״ב (CENTCOM) קרא לאזרחים איראנים להתרחק ממתקני משמרות המהפכה עם המשך הפעילות הקרבית."
+     },
+     "figs": {
+      "en": "Munitions: Missiles, fixed-wing aircraft, and drones; Timeline: Resumed 2027-01-01/02.",
+      "he": "חימוש: טילים, כלי טיס מאוישים וכטב״מים; לוח זמנים: חילופי האש התחדשו ב-01/02 בינואר 2027.",
+      "val": null,
+      "buyer": "N/A",
+      "seller": "N/A",
+      "item": "Aerial Strike Package"
+     },
+     "why": {
+      "en": "The strikes represent a decisive end to a 10-month lull, aiming to permanently degrade Iranian unconventional weapons programs and regional influence.",
+      "he": "התקיפות מסמנות סיום נחרץ להפוגה בת 10 חודשים, ומטרתן שחיקה לצמיתות של תוכניות הנשק הבלתי-קונבנציונלי של איראן וצמצום השפעתה האזורית."
+     },
+     "israel": {
+      "en": "The IDF confirmed active participation to eliminate existential threats posed by Tehran's nuclear ambitions.",
+      "he": "צה״ל אישר השתתפות פעילה במבצע לסיכול איומים קיומיים הנובעים משאיפות הגרעין של טהראן."
+     },
+     "src": [
+      {
+       "t": "Bharat Shakti",
+       "u": "https://bharatshakti.in/us-israel-launch-fresh-strikes-on-iran-tehran-retaliates-raising-fears-of-wider-regional-war"
+      },
+      {
+       "t": "UK Defence Journal",
+       "u": "https://ukdefencejournal.org.uk/us-and-israel-launch-fresh-strikes-across-iran"
+      }
+     ],
+     "note": {
+      "en": "UPDATE — Verified via cited open source(s).",
+      "he": "UPDATE — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://bharatshakti.in/wp-content/uploads/2027/01/Iran.jpg",
+     "photo_outlet": "Bharat Shakti",
+     "geo": {
+      "lat": 38.8249,
+      "lng": -76.9443,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "cca-drone",
+       "name_en": "Collaborative Combat Aircraft (CCA)",
+       "name_he": "מטוס קרב שיתופי בלתי-מאויש (CCA)",
+       "manufacturer": "Anduril (YFQ-44A) / General Atomics (YFQ-42A)",
+       "country": "United States",
+       "category_en": "Autonomous Unmanned Fighter Wingman",
+       "category_he": "כטב״ם קרב סילוני אוטונומי מלווה למטוסי דור 5/6",
+       "specs_en": "Autonomous turbofan-powered tactical wingman carrying AMRAAMs, EW payloads, or distributed AESA sensors teamed with F-35 and NGAD.",
+       "specs_he": "כלי טיס קרבי סילוני אוטונומי הנושא טילי אוויר-אוויר, חליפות ל״א ומכ״מים מבוזרים בשיתוף פעולה עם מטוסי קרב מאוישים."
+      }
+     ]
+    },
+    {
+     "id": "B2",
+     "domain": "aerial",
+     "priority": "standard",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "US, IR",
+     "countryHe": "ארה״ב, איראן",
+     "type": "Heavy Munitions",
+     "typeHe": "חימוש כבד",
+     "h": {
+      "en": "U.S. Deploys GBU-43/B MOAB Against IRGC Outpost on Farsi Island",
+      "he": "ארה״ב הטילה פצצת GBU-43/B (MOAB) על מוצב של משמרות המהפכה באי פארסי."
+     },
+     "s": {
+      "en": "CENTCOM confirmed the use of the 21,600-pound 'Mother of All Bombs' to destroy an IRGC base used for harassing Persian Gulf shipping.",
+      "he": "פיקוד המרכז של ארה״ב (CENTCOM) אישר את השימוש בפצצת ה-״אם כל הפצצות״, שמשקלה כ-9.8 טון, להשמדת בסיס של משמרות המהפכה ששימש להטרדת כלי שיט במפרץ הפרסי."
+     },
+     "what": {
+      "en": "The GBU-43/B Massive Ordnance Air Blast (MOAB) was dropped from a C-130 cargo aircraft targeting Farsi Island. This marks only the second combat use of the weapon (first in 2017). The MOAB is a GPS-guided thermobaric weapon designed for surface-level destruction over a wide area. CENTCOM released footage showing the munition leaving the aircraft and the subsequent blast on the IRGC outpost, which historically served as a base for fast-attack boats and surveillance.",
+      "he": "פצצת ה-GBU-43/B (MOAB) הוטלה ממטוס תובלה מסוג C-130 לעבר האי פארסי. זהו השימוש המבצעי השני בלבד בחימוש זה (הראשון נרשם ב-2017). ה-MOAB הוא חימוש תרמובארי מונחה GPS המיועד להרס נרחב מעל פני השטח. פיקוד המרכז פרסם תיעוד של הטלת החימוש והפיצוץ במוצב משמרות המהפכה, ששימש היסטורית כבסיס לסירות תקיפה מהירות ומערכי איסוף מודיעין."
+     },
+     "figs": {
+      "en": "Weight: 21,600 lbs (9.8 metric tons); Length: ~30 feet; Guidance: GPS; Platform: C-130.",
+      "he": "משקל: 21,600 ליברות (9.8 טון מטרי); אורך: כ-30 רגל; הנחיה: GPS; פלטפורמה: C-130.",
+      "val": null,
+      "buyer": "US Air Force",
+      "seller": "Dynetics (Original Manufacturer)",
+      "item": "GBU-43/B MOAB"
+     },
+     "why": {
+      "en": "The use of the MOAB signals a significant escalation in the psychological and kinetic intensity of the campaign, targeting high-value surface infrastructure that conventional bunker-busters might not address as efficiently in terms of blast radius.",
+      "he": "השימוש ב-MOAB מאותת על הסלמה משמעותית בעצימות הפסיכולוגית והקינטית של המערכה, תוך פגיעה בתשתיות שטח בעלות ערך גבוה, שפצצות חודרות בונקרים קונבנציונליות אינן מסוגלות להשמיד ביעילות דומה מבחינת רדיוס הפיצוץ."
+     },
+     "israel": {
+      "en": "While an American asset, the strike supports the joint objective of neutralizing IRGC maritime threats in the Persian Gulf.",
+      "he": "אף שמדובר בנכס אמריקאי, התקיפה משרתת את היעד המשותף של נטרול איומים ימיים מצד משמרות המהפכה במפרץ הפרסי."
+     },
+     "src": [
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/air/this-is-the-gbu-43-mother-of-all-bombs-striking-an-irgc-island-outpost-in-the-persian-gulf"
+      },
+      {
+       "t": "Defense Mirror",
+       "u": "https://www.defensemirror.com/news/42641"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://www.twz.com/wp-content/uploads/2027/01/MC130-MOAB-IRAN.jpg?quality=85",
+     "photo_outlet": "The War Zone",
+     "geo": {
+      "lat": 38.8596,
+      "lng": -76.8357,
+      "label_en": "United States (Pentagon / DoD)",
+      "label_he": "ארה״ב (הפנטגון / משרד ההגנה)"
+     },
+     "systems": [
+      {
+       "id": "sys-2027-01-02-1000__b2",
+       "name_en": "GBU-43/B MOAB",
+       "name_he": "GBU-43/B MOAB (חימוש כבד)",
+       "manufacturer": "Dynetics (Original Manufacturer)",
+       "country": "US, IR",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Weight: 21,600 lbs (9.8 metric tons); Length: ~30 feet; Guidance: GPS; Platform: C-130.",
+       "specs_he": "משקל: 21,600 ליברות (9.8 טון מטרי); אורך: כ-30 רגל; הנחיה: GPS; פלטפורמה: C-130."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2027-01-02-1000",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "A1": {
+     "url": "https://defensemirror.com/uploads//news/big/screensho_1798865736.png",
+     "outlet": "Defense Mirror",
+     "caption_en": "Explosions Heard Over Dubai as U.A.E. Intercepts Missiles After U.S.-Israeli Strikes on Iran",
+     "caption_he": "איחוד האמירויות וסעודיה יירטו טילים בליסטיים איראניים בעקבות התקיפות",
+     "credit_en": "Photo via Defense Mirror",
+     "credit_he": "תמונה דרך Defense Mirror",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Nighttime cityscape with a bright aerial light streak consistent with missile interception",
+     "context_reason": "The image depicts a night scene in an urban environment with an aerial phenomenon consistent with the reported missile interception events in the UAE.",
+     "dimensions": "640x427",
+     "local_src": "img/2027-01-02-1000/A1.jpg"
+    },
+    "A2": {
+     "url": "https://meta-defense.fr/wp-content/uploads/2026/11/rafale_meteor.jpg",
+     "outlet": "Meta-Defense EN",
+     "caption_en": "France prepares the COMETE long-range air-to-air missile to restore the Rafale’s interception autonomy",
+     "caption_he": "צרפת מפתחת את טיל ה-COMETE להשבת העצמאות המבצעית של מטוס הרפאל",
+     "credit_en": "Photo via Meta-Defense EN",
+     "credit_he": "תמונה דרך Meta-Defense EN",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "French Rafale fighter jet firing a long-range air-to-air missile",
+     "context_reason": "The image depicts a French Rafale aircraft, which is the primary platform for the COMETE missile program discussed in the article.",
+     "dimensions": "1024x682",
+     "local_src": "img/2027-01-02-1000/A2.jpg"
+    },
+    "B1": {
+     "url": "https://bharatshakti.in/wp-content/uploads/2027/01/Iran.jpg",
+     "outlet": "Bharat Shakti",
+     "caption_en": "US, Israel Launch Fresh Strikes on Iran, Tehran Retaliates, Raising Fears of Wider Regional War",
+     "caption_he": "ארה״ב וישראל מרחיבות את מבצע ״זעם אפי״ בתקיפות נרחבות ברחבי איראן",
+     "credit_en": "Photo via Bharat Shakti",
+     "credit_he": "תמונה דרך Bharat Shakti",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 80,
+     "context_visual": "Protest in Iran featuring flags and a portrait of a religious leader",
+     "context_reason": "The image depicts a public reaction in Iran, which is contextually relevant to the geopolitical tensions and military strikes described in the article.",
+     "dimensions": "900x600",
+     "local_src": "img/2027-01-02-1000/B1.jpg"
+    },
+    "B2": {
+     "url": "https://www.twz.com/wp-content/uploads/2027/01/MC130-MOAB-IRAN.jpg?quality=85",
+     "outlet": "The War Zone",
+     "caption_en": "This Is The GBU-43 Mother Of All Bombs Striking An IRGC Island Outpost In The Persian Gulf",
+     "caption_he": "ארה״ב הטילה פצצת GBU-43/B (MOAB) על מוצב של משמרות המהפכה באי פארסי.",
+     "credit_en": "Photo via The War Zone",
+     "credit_he": "תמונה דרך The War Zone",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 95,
+     "context_visual": "GBU-43/B MOAB detonation and MC-130 deployment footage",
+     "context_reason": "The image displays the specific weapon system (MOAB) and the delivery platform (MC-130) described in the story, consistent with official military combat footage.",
+     "dimensions": "1600x900",
+     "local_src": "img/2027-01-02-1000/B2.jpg"
+    }
+   }
+  },
   "2027-01-02-0600": {
    "date": "2027-01-02",
    "slot": "0600",
