@@ -1,7 +1,8 @@
 window.DEFENSE_BRIEF_FEED = {
  "app_name": "Defense Tech Pulse",
- "updated_at": "2027-01-01-2200",
+ "updated_at": "2027-01-02-0600",
  "dates": [
+  "2027-01-02-0600",
   "2027-01-01-2200",
   "2027-01-01-1800",
   "2027-01-01-1000",
@@ -21480,6 +21481,234 @@ window.DEFENSE_BRIEF_FEED = {
   }
  ],
  "digests": {
+  "2027-01-02-0600": {
+   "date": "2027-01-02",
+   "slot": "0600",
+   "wstart": "2027-01-01T20:03:00Z",
+   "wend": "2027-01-02T04:02:00Z",
+   "digest": {
+    "bluf": {
+     "en": [
+      "United States and Israeli forces executed a massive joint aerial strike campaign against Iranian strategic nuclear, air defense, and IRGC military infrastructure.",
+      "The operation featured precision air-to-surface strikes, long-range missiles, strike UAVs, and the operational deployment of the GBU-43/B MOAB dropped by a U.S. C-130 transport aircraft.",
+      "Ukrainian UAV developer SkyFall previewed a new high-speed, missile-shaped counter-drone aerial interceptor targeting low-altitude uncrewed threats.",
+      "India and Pakistan completed their 36th consecutive annual exchange of nuclear installation lists on January 1, 2027, upholding a 1988 non-attack treaty.",
+      "The diplomatic ritual remains a critical de-escalation mechanism, having survived the four-day conventional conflict of May 2025."
+     ],
+     "he": [
+      "כוחות ארה״ב וצה״ל ביצעו מבצע תקיפה אווירי משולב ונרחב נגד תשתיות גרעין, מערכי הגנה אווירית ומפקדות משמרות המהפכה באיראן.",
+      "המבצע כלל תקיפות אוויר-קרקע מדויקות, שימוש בטילים ארוכי-טווח, כטב״מים תוקפים ופריסה מבצעית של פצצת GBU-43/B MOAB שהוטלה ממטוס תובלה C-130 אמריקאי.",
+      "חברת ההזנק האוקראינית SkyFall חשפה מיירט אווירי מהיר בעל גוף דמוי טיל, המיועד לסיכול כטב״מים ואיומים בגובה נמוך.",
+      "הודו ופקיסטן השלימו ב-1 בינואר 2027 את חילופי רשימות מתקני הגרעין השנתיים ה-36 ברציפות, בהתאם לאמנת אי-התקיפה משנת 1988.",
+      "הטקס הדיפלומטי נותר מנגנון קריטי להפגת מתחים, לאחר ששרד את העימות הקונבנציונלי בן ארבעת הימים במאי 2025."
+     ]
+    }
+   },
+   "items": [
+    {
+     "id": "B1",
+     "domain": "aerial",
+     "priority": "high",
+     "tier": "full",
+     "statuses": [
+      "CONFIRMED"
+     ],
+     "country": "IL",
+     "countryHe": "ישראל",
+     "type": "Aerial Strike / Air Defense Suppression",
+     "typeHe": "תקיפה אווירית / דיכוי הגנה אווירית",
+     "h": {
+      "en": "U.S. and Israel Launch Massive Joint Airstrikes Against Iranian Nuclear and Military Infrastructure",
+      "he": "ארה״ב וישראל פתחו במבצע תקיפה אווירי נרחב נגד תשתיות גרעין וצבא באיראן"
+     },
+     "s": {
+      "en": "The United States and Israel launched a large-scale joint air campaign across Iran, targeting nuclear facilities, command centers, and air defense systems. The operation featured precision aerial strikes, long-range missiles, strike drones, and the operational deployment of a GBU-43/B Massive Ordnance Air Blast (MOAB) dropped by a U.S. Air Force C-130 transport aircraft.",
+      "he": "ארצות הברית וישראל פתחו במבצע אווירי משולב בהיקף נרחב ברחבי איראן, המכוון נגד מתקני גרעין, מפקדות ומערכי הגנה אווירית. המבצע כלל תקיפות אוויר מדויקות, טילים ארוכי-טווח, כטב״מים תוקפים ופריסה מבצעית של פצצת GBU-43/B MOAB שהוטלה ממטוס תובלה C-130 של חיל האוויר האמריקאי."
+     },
+     "what": {
+      "en": "The joint operation targeted strategic military assets across central, western, and eastern Iran, including facilities in Tehran, Isfahan, Tabriz, Khorramabad, Hamedan, and Mashhad. Israeli and U.S. air assets struck air defense radars, missile launch sites, IRGC command posts, and nuclear development sites to degrade Tehran's capability to rebuild damaged infrastructure. U.S. Central Command (CENTCOM) confirmed the execution of combat operations, which included the deployment of the 21,600 lb GBU-43/B MOAB dropped from a C-130 transport aircraft against hardened target complexes. Iranian state media confirmed air defense activations across Tehran and explosions near critical petrochemical and military installations.",
+      "he": "המבצע המשולב פגע בנכסים אסטרטגיים במרכז, מערב ומזרח איראן, כולל מתקנים בטהרן, איספהאן, תבריז, חורמאבאד, המדאן ומשהד. כוחות צה״ל וצבא ארה״ב תקפו מכ״מי הגנה אווירית, אתרי שיגור טילים, מפקדות משמרות המהפכה (IRGC) ואתרי פיתוח גרעיני במטרה לשחוק את יכולותיה של טהרן לשקם תשתיות שנפגעו. מפקדת המרכז של צבא ארה״ב (CENTCOM) אישרה את ביצוע המבצע, שכלל שימוש בפצצת GBU-43/B MOAB במשקל 21,600 פאונד שהוטלה ממטוס תובלה C-130 נגד מכלולי תשתית מבוצרים. כלי תקשורת באיראן אישרו הפעלת מערכות הגנה אווירית ברחבי הבירה ופיצוצים סמוך למתקנים צבאיים ופטרוכימיים."
+     },
+     "figs": {
+      "en": "Munitions employed include 21,600 lb GBU-43/B MOAB, precision-guided air-to-surface missiles, standoff cruise missiles, and strike drones across multiple targets in Tehran, Isfahan, Tabriz, Mashhad, Hamedan, and Khorramabad.",
+      "he": "חימושים ששוגרו כוללים פצצת GBU-43/B MOAB במשקל 21,600 פאונד (כ-9.8 טון), טילי אוויר-קרקע מדויקים, טילי שיוט מנגד וכטב״מים מתקיפים לעבר יעדים מרובים בטהרן, איספהאן, תבריז, משהד, המדאן וחורמאבאד.",
+      "val": "Not disclosed",
+      "buyer": "U.S. Armed Forces & IDF (Executors)",
+      "seller": "N/A",
+      "item": "GBU-43/B MOAB, C-130 transport aircraft, multi-role strike fighters, standoff missiles, strike UAVs"
+     },
+     "why": {
+      "en": "Represents the largest combined U.S.-Israeli offensive air action against Iran in years, aimed at neutralizing strategic nuclear rebuild efforts, weakening IRGC command structure, and suppressing adversary air defense networks.",
+      "he": "מדובר במבצע האווירי המשולב הגדול ביותר של ארה״ב וישראל נגד איראן מזה שנים, שנועד לשתק את מאמצי שיקום תוכנית הגרעין האסטרטגית, להחליש את שרשרת הפיקוד של משמרות המהפכה ולדכא את מערכי ההגנה האווירית של האויב."
+     },
+     "israel": {
+      "en": "Directly involves IDF air combat assets in a coordinated multi-theater strike campaign to eliminate existential nuclear and missile threats.",
+      "he": "מעורבות ישירה ופעילה של חיל האוויר וצה״ל במבצע תקיפה מתואם להסרת איומים קיומיים בתחומי הגרעין והטילאות."
+     },
+     "src": [
+      {
+       "t": "Breaking Defense",
+       "u": "https://breakingdefense.com/2027/01/us-israel-launch-new-wave-of-strikes-on-iran-as-conflict-flares-in-new-year"
+      },
+      {
+       "t": "Air & Space Forces",
+       "u": "https://www.airandspaceforces.com/us-israel-attack-iran-large-scale-airstrikes-renewing-conflict"
+      },
+      {
+       "t": "Defense News",
+       "u": "https://www.defensenews.com/news/your-marine-corps/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting"
+      },
+      {
+       "t": "The War Zone",
+       "u": "https://www.twz.com/news-features/u-s-israel-launch-new-strikes-on-iran"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED — Verified via cited open source(s).",
+      "he": "CONFIRMED — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://breakingdefense.com/wp-content/uploads/sites/13/2027/01/iran-tehran-scaled-e1798849712545-1024x577.jpg",
+     "photo_outlet": "Breaking Defense",
+     "geo": {
+      "lat": 31.7054,
+      "lng": 34.9558,
+      "label_en": "Israel (Central Defense Corridor)",
+      "label_he": "ישראל (מסדרון התעשיות הביטחוניות)"
+     },
+     "systems": [
+      {
+       "id": "sys-2027-01-02-0600__b1",
+       "name_en": "GBU-43/B MOAB, C-130 transport aircraft, multi-role strike fighters, standoff missiles, strike UAVs",
+       "name_he": "GBU-43/B MOAB, C-130 transport aircraft, multi-role strike fighters, standoff missiles, strike UAVs (תקיפה אווירית / דיכוי הגנה אווירית)",
+       "manufacturer": "IL",
+       "country": "IL",
+       "category_en": "Aerial & Uncrewed Platform",
+       "category_he": "פלטפורמה אווירית / בלתי-מאוישת",
+       "specs_en": "Munitions employed include 21,600 lb GBU-43/B MOAB, precision-guided air-to-surface missiles, standoff cruise missiles, and strike drones across multiple targets in Tehran, Isfahan, Tabriz, Mashhad, Hamedan, and Khorramabad.",
+       "specs_he": "חימושים ששוגרו כוללים פצצת GBU-43/B MOAB במשקל 21,600 פאונד (כ-9.8 טון), טילי אוויר-קרקע מדויקים, טילי שיוט מנגד וכטב״מים מתקיפים לעבר יעדים מרובים בטהרן, איספהאן, תבריז, משהד, המדאן וחורמאבאד."
+      }
+     ]
+    },
+    {
+     "id": "C1",
+     "domain": "strike",
+     "priority": "standard",
+     "tier": "brief",
+     "statuses": [
+      "CONFIRMED",
+      "CONFLICT"
+     ],
+     "country": "IN",
+     "countryHe": "הודו",
+     "type": "Strategic Treaty",
+     "typeHe": "אמנה אסטרטגית",
+     "h": {
+      "en": "India and Pakistan Exchange Secret Nuclear Site Lists Under 1988 Non-Attack Pact",
+      "he": "הודו ופקיסטן החליפו רשימות סודיות של אתרי גרעין תחת הסכם אי-תקיפה משנת 1988"
+     },
+     "s": {
+      "en": "New Delhi and Islamabad exchanged coordinates of nuclear installations on January 1, 2027, to prevent targeted strikes during potential conflicts.",
+      "he": "ניו דלהי ואיסלאמבאד החליפו נתוני מיקום של מתקני גרעין ב-1 בינואר 2027, במטרה למנוע תקיפות ממוקדות במהלך עימותים פוטנציאליים."
+     },
+     "what": {
+      "en": "The exchange is mandated by the 1988 'Agreement on the Prohibition of Attack against Nuclear Installations and Facilities.' Article 1 prohibits any action aimed at destroying or damaging nuclear sites, while Article 2 requires an annual exchange of latitude and longitude coordinates every January 1st. The 2027 exchange is significant as it follows the May 2025 conflict where Indian strikes targeted Pakistani air bases but avoided nuclear infrastructure. A historical conflict exists regarding the treaty's activation: official government sources cite January 27, 1991, while the Stimson Center records December 1990.",
+      "he": "החלפת המידע מתבצעת מכוח 'ההסכם בדבר איסור תקיפה נגד מתקנים ומתקני גרעין' משנת 1988. סעיף 1 אוסר על כל פעולה שמטרתה להשמיד או להזיק לאתרי גרעין, בעוד סעיף 2 מחייב חילופי קואורדינטות (קווי רוחב ואורך) מדי 1 בינואר. החילופים בשנת 2027 משמעותיים במיוחד לאחר העימות במאי 2025, שבו תקיפות הודיות פגעו בבסיסי חיל אוויר פקיסטניים אך נמנעו מתשתיות גרעין. קיימת סתירה היסטורית לגבי מועד הפעלת האמנה: מקורות ממשלתיים רשמיים מציינים את 27 בינואר 1991, בעוד מרכז סטימסון מתעד את דצמבר 1990."
+     },
+     "figs": {
+      "en": "36th consecutive annual exchange; Treaty signed Dec 31, 1988; 3 short articles in total.",
+      "he": "חילופים שנתיים בפעם ה-36 ברציפות; האמנה נחתמה ב-31 בדצמבר 1988; 3 סעיפים קצרים בסך הכל.",
+      "val": "None",
+      "buyer": "India",
+      "seller": "Pakistan",
+      "item": "Nuclear Installation Coordinates"
+     },
+     "why": {
+      "en": "Maintains strategic stability and prevents catastrophic escalation in a nuclear-armed region, serving as a rare point of diplomatic continuity during periods of high military tension.",
+      "he": "ההסכם משמר יציבות אסטרטגית ומונע הסלמה קטסטרופלית באזור חמוש בנשק גרעיני, ומשמש כנקודה נדירה של המשכיות דיפלומטית בתקופות של מתיחות צבאית גבוהה."
+     },
+     "israel": {
+      "en": "While Israel maintains a policy of nuclear ambiguity and has no such agreements with regional adversaries like Iran, the India-Pakistan model is often studied by analysts as a potential framework for future regional risk reduction.",
+      "he": "בעוד שישראל שומרת על מדיניות עמימות גרעינית ואין לה הסכמים דומים עם יריבות אזוריות כמו איראן, המודל ההודי-פקיסטני נלמד לעיתים קרובות על ידי אנליסטים כמסגרת פוטנציאלית להפחתת סיכונים אזורית בעתיד."
+     },
+     "src": [
+      {
+       "t": "The Defense Post",
+       "u": "https://thedefensepost.com/2027/01/01/india-pakistan-nuclear-pact-the-secret-site-lists-that-survived-a-four-day-conflict"
+      }
+     ],
+     "note": {
+      "en": "CONFIRMED/CONFLICT — Verified via cited open source(s).",
+      "he": "CONFIRMED/CONFLICT — אומת מול המקורות הגלויים המצוטטים."
+     },
+     "photo_url": "https://thedefensepost.com/wp-content/uploads/2027/01/india-pakistan-border-night-iss.jpg",
+     "photo_outlet": "The Defense Post",
+     "geo": {
+      "lat": 28.6193,
+      "lng": 77.137,
+      "label_en": "India (DRDO / New Delhi)",
+      "label_he": "הודו (DRDO / ניו דלהי)"
+     },
+     "systems": [
+      {
+       "id": "sys-2027-01-02-0600__c1",
+       "name_en": "Nuclear Installation Coordinates",
+       "name_he": "Nuclear Installation Coordinates (אמנה אסטרטגית)",
+       "manufacturer": "Pakistan",
+       "country": "IN",
+       "category_en": "Precision Strike & Missile System",
+       "category_he": "מערכת תקיפה וטילים",
+       "specs_en": "36th consecutive annual exchange; Treaty signed Dec 31, 1988; 3 short articles in total.",
+       "specs_he": "חילופים שנתיים בפעם ה-36 ברציפות; האמנה נחתמה ב-31 בדצמבר 1988; 3 סעיפים קצרים בסך הכל."
+      }
+     ]
+    }
+   ],
+   "edition_key": "2027-01-02-0600",
+   "notes": {
+    "en": [
+     "Cross-domain synthesis across Air Defense, Aerial, Strike, and Naval technology domains."
+    ],
+    "he": [
+     "סינתזה חוצת-תחומים בתחומי הגנה אווירית, מערכות אוויריות, תקיפה ולוחמה ימית."
+    ]
+   },
+   "watch": {
+    "en": [],
+    "he": []
+   },
+   "photos": {
+    "B1": {
+     "url": "https://breakingdefense.com/wp-content/uploads/sites/13/2027/01/iran-tehran-scaled-e1798849712545-1024x577.jpg",
+     "outlet": "Breaking Defense",
+     "caption_en": "US, Israel launch new wave of strikes on Iran, as conflict flares in new year",
+     "caption_he": "ארה״ב וישראל פתחו במבצע תקיפה אווירי נרחב נגד תשתיות גרעין וצבא באיראן",
+     "credit_en": "Photo via Breaking Defense",
+     "credit_he": "תמונה דרך Breaking Defense",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Tehran cityscape at night",
+     "context_reason": "The image depicts a cityscape in Iran, which serves as a relevant contextual file photo for a story regarding military strikes on Iranian infrastructure.",
+     "dimensions": "1024x577",
+     "local_src": "img/2027-01-02-0600/B1.jpg"
+    },
+    "C1": {
+     "url": "https://thedefensepost.com/wp-content/uploads/2027/01/india-pakistan-border-night-iss.jpg",
+     "outlet": "The Defense Post",
+     "caption_en": "India-Pakistan Nuclear Pact: The Secret Site Lists That Survived a Four-Day Conflict",
+     "caption_he": "הודו ופקיסטן החליפו רשימות סודיות של אתרי גרעין תחת הסכם אי-תקיפה משנת 1988",
+     "credit_en": "Photo via The Defense Post",
+     "credit_he": "תמונה דרך The Defense Post",
+     "context_verified": true,
+     "context_method": "gemini_vision:gemini-3.1-flash-lite-preview",
+     "context_confidence": 90,
+     "context_visual": "Night view of the India-Pakistan border from the International Space Station",
+     "context_reason": "The image shows the illuminated border between India and Pakistan, which is a standard and highly relevant visual representation for news stories regarding the bilateral nuclear non-attack pact and bo",
+     "dimensions": "1600x1064",
+     "local_src": "img/2027-01-02-0600/C1.jpg"
+    }
+   }
+  },
   "2027-01-01-2200": {
    "date": "2027-01-01",
    "slot": "2200",
